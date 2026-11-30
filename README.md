@@ -19,7 +19,7 @@ show up in the same place when the author publishes a new release.
 ## Available plugins
 
 <!-- plugins:start -->
-26 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
+27 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
 
 ### Tool changers
 
@@ -216,6 +216,14 @@ Wireless pendant activation and firmware updates.
 <b><a href="https://github.com/siganberg/ncsender-plugin-rgbled">RGB LED (Beta)</a></b><br>
 <sub>by Francis Marasigan · Community and Pro · <a href="https://github.com/siganberg/ncsender-plugin-rgbled/releases">releases</a></sub><br>
 Wireless RGB LED accessory — the strip mirrors the app&#x27;s machine status (green while running, red on alarm, fireworks on job complete). Beta — for testing only.
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><a href="https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum"><img src="https://raw.githubusercontent.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/main/plugin/icon.png" width="56" height="56" alt=""></a></td>
+<td>
+<b><a href="https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum">Shelly Dust &amp; Vacuum</a></b><br>
+<sub>by Gedas-dev · Community and Pro · <a href="https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases">releases</a></sub><br>
+Switches a dust extractor and a vacuum pump through Shelly relays (Gen2 or newer) on the local network: the extractor follows the spindle, the pump is switched by hand, and each can have an On / Off switch on the main screen that shows when it runs.
 </td>
 </tr>
 <tr>
