@@ -70,7 +70,7 @@ jobs:
               fail=1
             fi
 
-            if [ "$(echo "$entry" | jq '.platforms | type')" = "object" ]; then
+            if [ "$(echo "$entry" | jq -r '.platforms | type')" = "object" ]; then
               plat_keys=$(echo "$entry" | jq -r '.platforms | keys[]')
               for k in $plat_keys; do
                 if ! printf '%s\n' "${VALID_PLATFORMS[@]}" | grep -qx "$k"; then
