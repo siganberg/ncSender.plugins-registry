@@ -197,7 +197,7 @@ G-code reference, line explainer, and toolpath navigator in one. Type ?keyword i
 <tr>
 <td width="72" align="center" valign="top"><a href="https://github.com/stmoha/ncsender-plugin-ha-switches"><img src="https://raw.githubusercontent.com/stmoha/ncsender-plugin-ha-switches/main/icon.png" width="56" height="56" alt=""></a></td>
 <td>
-<b><a href="https://github.com/stmoha/ncsender-plugin-ha-switches">HA Switches</a></b><br>
+<b><a href="https://github.com/stmoha/ncsender-plugin-ha-switches">HA Devices</a></b><br>
 <sub>by stmoha · Community and Pro · <a href="https://github.com/stmoha/ncsender-plugin-ha-switches/releases">releases</a></sub><br>
 Switch Home Assistant devices (chiller, air assist, dust collector, lights, even the controller&#x27;s power) from ncSender, with their live on/off state. Works with the controller off or a job paused. Optional hold-to-press and slow-device waits per switch. Needs the ha-ncsender Home Assistant integration v0.5.0+.
 </td>
