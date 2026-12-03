@@ -431,5 +431,21 @@
       "v2": "2.0.225",
       "pro-v2": "2.0.316"
     }
+  },
+  {
+    "id": "com.ncsender.autofit",
+    "name": "AutoFit",
+    "author": "Francis Marasigan",
+    "description": "Fill your material with as many copies of a part as fit, and work around knots and other bad areas.",
+    "category": "gcode-generator",
+    "version": "0.1.0",
+    "iconUrl": "https://raw.githubusercontent.com/siganberg/ncsender-plugin-autofit/main/logo.png",
+    "repository": "https://github.com/siganberg/ncsender-plugin-autofit",
+    "releaseUrl": "https://github.com/siganberg/ncsender-plugin-autofit/releases",
+    "minAppVersion": "2.0.88",
+    "platforms": {
+      "v2": "2.0.88",
+      "pro-v2": "2.0.149"
+    }
   }
 ]
