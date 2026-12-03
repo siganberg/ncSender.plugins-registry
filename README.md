@@ -19,7 +19,7 @@ show up in the same place when the author publishes a new release.
 ## Available plugins
 
 <!-- plugins:start -->
-27 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
+28 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
 
 ### Tool changers
 
@@ -59,6 +59,14 @@ Automatic tool changer support for Rapid Change ATC system.
 <b><a href="https://github.com/siganberg/ncSender.plugins-3dmesh">3DMesh</a></b><br>
 <sub>by Francis Marasigan · Pro only · <a href="https://github.com/siganberg/ncSender.plugins-3dmesh/releases">releases</a></sub><br>
 Surface mesh probing with Z compensation for milling curved materials using flat programming.
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><a href="https://github.com/siganberg/ncsender-plugin-autofit"><img src="https://raw.githubusercontent.com/siganberg/ncsender-plugin-autofit/main/logo.png" width="56" height="56" alt=""></a></td>
+<td>
+<b><a href="https://github.com/siganberg/ncsender-plugin-autofit">AutoFit</a></b><br>
+<sub>by Francis Marasigan · Community and Pro · <a href="https://github.com/siganberg/ncsender-plugin-autofit/releases">releases</a></sub><br>
+Fill your material with as many copies of a part as fit, and work around knots and other bad areas.
 </td>
 </tr>
 <tr>
