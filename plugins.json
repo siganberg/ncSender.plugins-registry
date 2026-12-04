@@ -447,5 +447,21 @@
       "v2": "2.0.88",
       "pro-v2": "2.0.149"
     }
+  },
+  {
+    "id": "com.tmuka.chipload-test",
+    "name": "Chipload Test (Beta)",
+    "author": "tmuka",
+    "description": "Finds the chip load, feeds and speeds for an end mill or router bit in your material: cuts a labelled grid of test slots or pockets around the starting feeds for your bit and material, varying the spindle RPM, depth of cut, stepover or the tool against the feed rate. A preview coloured by chip load, Refine around the best cell, and saved results. For Grbl, grblHAL and FluidNC. Beta — for testing only.",
+    "category": "gcode-generator",
+    "version": "0.2.0",
+    "iconUrl": "https://raw.githubusercontent.com/tmuka/ncsender-plugin-chipload-test/v0.2.0/icon.png",
+    "repository": "https://github.com/tmuka/ncsender-plugin-chipload-test",
+    "releaseUrl": "https://github.com/tmuka/ncsender-plugin-chipload-test/releases",
+    "minAppVersion": "2.0.88",
+    "platforms": {
+      "v2": "2.0.88",
+      "pro-v2": "2.0.149"
+    }
   }
 ]
