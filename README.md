@@ -16,6 +16,11 @@ releases live in its author's own repository.
 ncSender downloads the plugin's latest release from its repository. Updates
 show up in the same place when the author publishes a new release.
 
+Plugins are written and released by their authors. An entry is checked when
+it is added here, but later releases come straight from the author's
+repository and are not reviewed. A plugin with a **Beta** tag is still being
+tested: try it on scrap first.
+
 ## Available plugins
 
 <!-- plugins:start -->
@@ -270,8 +275,9 @@ For ncSender kiosks: syncs a folder of your Vaultix cloud drive with the file ma
    [CONTRIBUTING.md](./CONTRIBUTING.md) for the fields.
 
 A new release does not need a pull request here. ncSender reads the latest
-release from your repository, so update your entry only when a field is wrong,
-`minAppVersion` goes up, or the supported platforms change.
+release from your repository, so update your entry only when the plugin leaves
+beta, a field is wrong, `minAppVersion` goes up, or the supported platforms
+change.
 
 ## Help
 

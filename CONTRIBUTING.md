@@ -4,6 +4,11 @@ Adding your plugin to this registry makes it discoverable inside every user's
 **Plugins** panel — one click to install, and OTA updates when you cut a new
 release. Anyone can submit; there's no first-party/community distinction.
 
+**One PR to list a plugin, not one per release.** Open a PR when you first list
+your plugin, and again when it leaves beta (to remove `(Beta)` from its name).
+New versions reach users from your GitHub releases by themselves, so please
+don't open a PR here for them.
+
 ## Before you submit
 
 Your plugin must already exist and be installable on its own — the registry
@@ -51,7 +56,7 @@ Every plugin is one object inside the top-level array in `plugins.json`:
 | `author` | ✅ | Your name or handle. |
 | `description` | ✅ | One sentence. Users see this in the plugin list. |
 | `category` | ✅ | One of: `utility`, `tool-changer`, `gcode-generator`. Pick the closest match; open an issue if none fit. |
-| `version` | ✅ | Semver (`MAJOR.MINOR.PATCH`) of the latest release. Bump when you cut a new release. |
+| `version` | ✅ | Semver (`MAJOR.MINOR.PATCH`) of the release you list. No need to change it for later releases. |
 | `iconUrl` | ✅ | Public HTTPS URL to a square PNG or SVG (~256×256 is plenty). |
 | `repository` | ✅ | GitHub URL of the plugin's source repo. |
 | `releaseUrl` | ✅ | GitHub releases page. Usually `<repository>/releases`. |
@@ -85,12 +90,31 @@ other flavors too, list each with the earliest version that supports it.
    check the plugin, and merge. Once merged, your entry ships to every ncSender
    install on the next Plugins panel refresh.
 
+## Betas and pre-releases
+
+If your plugin is still being tested, end its `name` with ` (Beta)`, e.g.
+`"My Plugin (Beta)"`. The Plugin Manager shows the name without it and adds a
+**Beta** tag. When the plugin is ready for everyone, open a PR that removes it.
+
+ncSender picks the release this way (see
+[Publishing](https://docs.ncsender.xyz/plugin-dev/publishing/)):
+
+- **Install** takes GitHub's *latest* release, which never includes a
+  pre-release. A plugin needs at least one full (not pre-release) release
+  before it can be installed from the registry.
+- **Updates** on the Stable update channel are full releases only. Users on
+  the beta (Development) channel are offered pre-releases too.
+
+So to try a new version with testers first, publish it as a GitHub
+pre-release, then as a full release when it's ready for everyone.
+
 ## Updating an existing entry
 
-You **do not** need to open a PR for every release — the app doesn't check the
+Please **don't** open a PR for each release — the app doesn't check the
 `version` field for update decisions; it reads the latest release from
 `releaseUrl` at install time. Only update `plugins.json` when:
 
+- The plugin leaves beta: remove `(Beta)` from `name`.
 - A field is factually wrong (renamed repo, moved icon, etc.).
 - You raised the `minAppVersion` because you started using newer APIs.
 - You added or removed a supported platform.
