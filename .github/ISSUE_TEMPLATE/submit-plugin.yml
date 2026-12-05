@@ -1,0 +1,13 @@
+name: Submit a plugin
+description: Add your plugin to ncSender's Plugin Manager
+title: "Add my plugin"
+labels: [submission]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Your plugin's GitHub repository
+      description: It needs a release with the plugin's .zip attached. Everything else is read from the plugin's manifest.json.
+      placeholder: https://github.com/you/your-plugin
+    validations:
+      required: true

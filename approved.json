@@ -1,0 +1,338 @@
+{
+  "com.cncdocs.gcode-reference": {
+    "stable": {
+      "version": "2.2.0",
+      "sha256": "73302e6c85b6bdf0c07ba6493ffdf75a22764f29b0e815e6adeab364f9d6fec1",
+      "url": "https://github.com/stmoha/ncsender-plugin-gcode-reference/releases/download/v2.2.0/com.cncdocs.gcode-reference_v2.2.0.zip",
+      "tag": "v2.2.0",
+      "assetId": 763956968,
+      "minAppVersion": "0.3.111",
+      "approvedAt": "2026-12-05T00:44:30Z",
+      "by": "baseline"
+    }
+  },
+  "com.cncdocs.ha-switches": {
+    "stable": {
+      "version": "0.3.0",
+      "sha256": "340dcb38446a2a5e9881ee2511425d1c9d2e2105c72dcec6971920bd9085353d",
+      "url": "https://github.com/stmoha/ncsender-plugin-ha-switches/releases/download/v0.3.0/com.cncdocs.ha-switches_v0.3.0.zip",
+      "tag": "v0.3.0",
+      "assetId": 815916280,
+      "minAppVersion": "0.3.111",
+      "approvedAt": "2026-12-05T00:44:38Z",
+      "by": "baseline"
+    }
+  },
+  "com.cncdocs.rotary-cam": {
+    "stable": {
+      "version": "0.15.2",
+      "sha256": "911676953eba682c17897861461cce8b12fcd749e493e04622b8767fb91f2460",
+      "url": "https://github.com/stmoha/ncsender-plugin-rotary-cam/releases/download/v0.15.2/com.cncdocs.rotary-cam_v0.15.2.zip",
+      "tag": "v0.15.2",
+      "assetId": 781438674,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:34Z",
+      "by": "baseline"
+    }
+  },
+  "com.community.shellydustextractor": {
+    "stable": {
+      "version": "0.10.0",
+      "sha256": "fd9fb0a31d7074282a0d742661c7c18b8ae950a35410ef33d3cf64ac334b9f8c",
+      "url": "https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases/download/v0.10.0/com.community.shellydustextractor_v0.10.0.zip",
+      "tag": "v0.10.0",
+      "assetId": 831369412,
+      "minAppVersion": "2.0.225",
+      "approvedAt": "2026-12-05T00:44:39Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.3dmesh": {
+    "stable": {
+      "version": "0.1.3",
+      "sha256": "fb971e544fac20aae6165f36b59c8b62dbf70e801d840d9930ccff24a8194314",
+      "url": "https://github.com/siganberg/ncSender.plugins-3dmesh/releases/download/v0.1.3/com.ncsender.3dmesh_v0.1.3.zip",
+      "tag": "v0.1.3",
+      "assetId": 652113629,
+      "minAppVersion": "2.0.0",
+      "approvedAt": "2026-12-05T00:44:28Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.autodustboot": {
+    "stable": {
+      "version": "0.3.18",
+      "sha256": "68890dd3c7ed1cf8e4754383786c6c333efb7bf9f78d3e025a1215ee8fd1dff6",
+      "url": "https://github.com/siganberg/ncsender-plugin-autodustboot/releases/download/v0.3.18/com.ncsender.autodustboot_v0.3.18.zip",
+      "tag": "v0.3.18",
+      "assetId": 768904509,
+      "minAppVersion": "0.3.111",
+      "approvedAt": "2026-12-05T00:44:24Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.autofit": {
+    "stable": {
+      "version": "0.1.0",
+      "sha256": "ef39a9457eb3aa1748143a9ca78ac3dc247c27f4f62eb5f483399f6ec124faf6",
+      "url": "https://github.com/siganberg/ncsender-plugin-autofit/releases/download/v0.1.0/com.ncsender.autofit_v0.1.0.zip",
+      "tag": "v0.1.0",
+      "assetId": 829547360,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:40Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.boxjoints": {
+    "stable": {
+      "version": "0.1.6",
+      "sha256": "a2ea5e8b855c45db22d44825434f19723f34cc92e952c4d764c94d3fa7e557d9",
+      "url": "https://github.com/siganberg/ncsender-plugin-boxjoints/releases/download/v0.1.6/com.ncsender.boxjoints_v0.1.6.zip",
+      "tag": "v0.1.6",
+      "assetId": 376044106,
+      "minAppVersion": "0.3.19",
+      "approvedAt": "2026-12-05T00:44:27Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.dustdocker-dustboot": {
+    "stable": {
+      "version": "1.4.1",
+      "sha256": "16679644a040398cdfbffed3506d8fe499d1a08a003e4f3878aa01a3388dc2f5",
+      "url": "https://github.com/slgreen22/ncsender-plugin-dustdocker-dustboot/releases/download/v1.4.1/dust-docker-dust-boot-1.4.1.zip",
+      "tag": "v1.4.1",
+      "assetId": 650568502,
+      "minAppVersion": "2.0.176",
+      "approvedAt": "2026-12-05T00:44:25Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.edgealign": {
+    "stable": {
+      "version": "0.1.3",
+      "sha256": "8f807a1072507d37c27ab0271d6e325ff937295a328c2de7a0afe76f033d3d6a",
+      "url": "https://github.com/siganberg/ncSender.plugins.edge-align/releases/download/v0.1.3/com.ncsender.edgealign_v0.1.3.zip",
+      "tag": "v0.1.3",
+      "assetId": 652112777,
+      "minAppVersion": "2.0.0",
+      "approvedAt": "2026-12-05T00:44:29Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.fusion360-import": {
+    "stable": {
+      "version": "3.1.0",
+      "sha256": "d5cac5a0b717e803e69c0477783a4d13ee590c4adfbb1573671a606fe9b96638",
+      "url": "https://github.com/cotepat/ncsender-plugin-fusion360-tool-importer/releases/download/v3.1.0/com.ncsender.fusion360-import-v3.1.0.zip",
+      "tag": "v3.1.0",
+      "assetId": 700175674,
+      "minAppVersion": "2.0.173",
+      "approvedAt": "2026-12-05T00:44:29Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.manualtoolchange": {
+    "stable": {
+      "version": "0.1.56",
+      "sha256": "73a40b473192cd26aef2a7f16e05bcc0101f456746e0d05d17fe5ccfa0e268a6",
+      "url": "https://github.com/siganberg/ncsender-plugin-manualtoolchanger/releases/download/v0.1.56/com.ncsender.manualtoolchange_v0.1.56.zip",
+      "tag": "v0.1.56",
+      "assetId": 834312057,
+      "minAppVersion": "2.0.175",
+      "approvedAt": "2026-12-05T00:44:26Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.nccam": {
+    "stable": {
+      "version": "0.1.10",
+      "sha256": "aab98bc41900d857150a3b97b0cbfdac73b9a1b0c8254917cfb6502bce554d59",
+      "url": "https://github.com/siganberg/ncsender-plugin-nccam/releases/download/v0.1.10/com.ncsender.nccam_v0.1.10.zip",
+      "tag": "v0.1.10",
+      "assetId": 792321358,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:33Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.pendant": {
+    "stable": {
+      "version": "0.1.1",
+      "sha256": "2e326178828ed6488cd6114ddb144cd90447f12c1f9f2cddfc7a9dde9dfa1586",
+      "url": "https://github.com/siganberg/ncsender-plugin-pendant/releases/download/v0.1.1/com.ncsender.pendant_v0.1.1.zip",
+      "tag": "v0.1.1",
+      "assetId": 525649388,
+      "minAppVersion": "0.3.111",
+      "approvedAt": "2026-12-05T00:44:31Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.pneumaticatc": {
+    "stable": {
+      "version": "0.1.69",
+      "sha256": "1509b9d5c9699df260c8fd598bbb13d4e51ff3ff0a6503e7bcda2834454415ac",
+      "url": "https://github.com/siganberg/ncsender-plugin-pneumaticatc/releases/download/v0.1.69/com.ncsender.pneumaticatc_v0.1.69.zip",
+      "tag": "v0.1.69",
+      "assetId": 834253001,
+      "minAppVersion": "2.0.182",
+      "approvedAt": "2026-12-05T00:44:30Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.quickcut": {
+    "stable": {
+      "version": "0.2.9",
+      "sha256": "e1c21e00873813ebd2abc3a821ce5b7a607829c134d95289cab7ad10e50732cc",
+      "url": "https://github.com/siganberg/ncsender-plugin-quickcut/releases/download/v0.2.9/com.ncsender.quickcut_v0.2.9.zip",
+      "tag": "v0.2.9",
+      "assetId": 824031212,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:32Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.rapidchangeatc": {
+    "stable": {
+      "version": "0.1.82",
+      "sha256": "6a9e905276c3e2327bb55ef9f29205dfce3a6c39248ed0c8fd581b75d551a955",
+      "url": "https://github.com/siganberg/ncsender-plugin-rapidchangeatc/releases/download/v0.1.82/com.ncsender.rapidchangeatc_v0.1.82.zip",
+      "tag": "v0.1.82",
+      "assetId": 834252924,
+      "minAppVersion": "2.0.175",
+      "approvedAt": "2026-12-05T00:44:25Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.replicator": {
+    "stable": {
+      "version": "0.1.11",
+      "sha256": "4e18e47003936515ec28505ba65fe69c7ecedcfb56e085edd1ac512e4aa66fe8",
+      "url": "https://github.com/siganberg/ncsender-plugin-replicator/releases/download/v0.1.11/com.ncsender.replicator_v0.1.11.zip",
+      "tag": "v0.1.11",
+      "assetId": 604259237,
+      "minAppVersion": "0.3.111",
+      "approvedAt": "2026-12-05T00:44:27Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.rgbled": {
+    "stable": {
+      "version": "0.1.9",
+      "sha256": "097e66feeac0c643f1ad70015049c4c8978a1d1cd89e787151994e3ddc7dbc76",
+      "url": "https://github.com/siganberg/ncsender-plugin-rgbled/releases/download/v0.1.9/com.ncsender.rgbled_v0.1.9.zip",
+      "tag": "v0.1.9",
+      "assetId": 693237094,
+      "minAppVersion": "0.3.111",
+      "approvedAt": "2026-12-05T00:44:31Z",
+      "by": "baseline"
+    }
+  },
+  "com.ncsender.vaultix": {
+    "stable": {
+      "version": "0.1.2",
+      "sha256": "290c7e7e379f7f308b0813661cce64cd96548913accab30508452c44acffa1e3",
+      "url": "https://github.com/siganberg/ncsender-plugin-vaultix/releases/download/v0.1.2/com.ncsender.vaultix_v0.1.2.zip",
+      "tag": "v0.1.2",
+      "assetId": 733623298,
+      "minAppVersion": "2.0.225",
+      "approvedAt": "2026-12-05T00:44:35Z",
+      "by": "baseline"
+    }
+  },
+  "com.tmuka.carved-box": {
+    "stable": {
+      "version": "0.7.0",
+      "sha256": "c166b164904de9ba4f4947f260d56fcb9c3198bb4d32f46f513e3b6d677c5a1e",
+      "url": "https://github.com/tmuka/ncsender-plugin-carved-box/releases/download/v0.7.0/com.tmuka.carved-box_v0.7.0.zip",
+      "tag": "v0.7.0",
+      "assetId": 811102985,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:38Z",
+      "by": "baseline"
+    }
+  },
+  "com.tmuka.cnc-tutor": {
+    "stable": {
+      "version": "0.2.2",
+      "sha256": "67481675e24939f020b5c95db94e5b0d47f82e98f48e6b7a786d486a7dce8e0f",
+      "url": "https://github.com/tmuka/ncsender-plugin-cnc-tutor/releases/download/v0.2.2/com.tmuka.cnc-tutor_v0.2.2.zip",
+      "tag": "v0.2.2",
+      "assetId": 722925173,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:37Z",
+      "by": "baseline"
+    }
+  },
+  "com.tmuka.drag-knife": {
+    "stable": {
+      "version": "0.1.10",
+      "sha256": "76bb2184f83f7243cc7c56fb6cddd753ada3e3230f0d1275fc14a8997cbcde12",
+      "url": "https://github.com/tmuka/ncsender-plugin-dragknife/releases/download/v0.1.10/com.tmuka.drag-knife_v0.1.10.zip",
+      "tag": "v0.1.10",
+      "assetId": 803292006,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:37Z",
+      "by": "baseline"
+    }
+  },
+  "com.tmuka.folding-box": {
+    "stable": {
+      "version": "0.1.3",
+      "sha256": "e6f8a17554eae70766026449f87dafb5f249a7f4e5273c2fe75006cb5177e005",
+      "url": "https://github.com/tmuka/ncsender-plugin-folding-box/releases/download/v0.1.3/com.tmuka.folding-box_v0.1.3.zip",
+      "tag": "v0.1.3",
+      "assetId": 812388362,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:39Z",
+      "by": "baseline"
+    }
+  },
+  "com.tmuka.gears": {
+    "stable": {
+      "version": "0.7.9",
+      "sha256": "5881908ed5ec7fc872b93e574ee3fec062b704b0cdcda22a03fb79dcfb2a2979",
+      "url": "https://github.com/tmuka/ncsender-plugin-gears/releases/download/v0.7.9/com.tmuka.gears_v0.7.9.zip",
+      "tag": "v0.7.9",
+      "assetId": 810285863,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:35Z",
+      "by": "baseline"
+    }
+  },
+  "com.tmuka.nccut2d": {
+    "stable": {
+      "version": "0.1.4",
+      "sha256": "3f65155bdc7d18823bf8bbca474de95d03c1aecce120d04113ea8c127ed2a7d6",
+      "url": "https://github.com/tmuka/ncsender-plugin-nccut2d/releases/download/v0.1.4/com.tmuka.nccut2d_v0.1.4.zip",
+      "tag": "v0.1.4",
+      "assetId": 802212000,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-05T00:44:36Z",
+      "by": "baseline"
+    }
+  },
+  "com.tmuka.spoilboard-toolbox": {
+    "stable": {
+      "version": "0.5.23",
+      "sha256": "8e4e73beb4a44fcd29d417a8992848e2b1542167716820e3ded78b7d569c7f9d",
+      "url": "https://github.com/tmuka/ncsender-plugin-spoilboard-toolbox/releases/download/v0.5.23/com.tmuka.spoilboard-toolbox_v0.5.23.zip",
+      "tag": "v0.5.23",
+      "assetId": 817611707,
+      "minAppVersion": "2.0.163",
+      "approvedAt": "2026-12-05T00:44:33Z",
+      "by": "baseline"
+    }
+  },
+  "community.vacuum-gauge": {
+    "stable": {
+      "version": "1.11.2",
+      "sha256": "2abb075040c70dad67a5461c244b9a7028a9f9fc9f3c047945385b0019b6242d",
+      "url": "https://github.com/Gedas-dev/ncsender-plugin-vacuum-gauge/releases/download/v1.11.2/community.vacuum-gauge_v1.11.2.zip",
+      "tag": "v1.11.2",
+      "assetId": 832334184,
+      "minAppVersion": "2.0.225",
+      "approvedAt": "2026-12-05T00:44:36Z",
+      "by": "baseline"
+    }
+  }
+}
