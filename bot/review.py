@@ -18,7 +18,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-from plugin_files import CATEGORIES, AuthorProblem, MAX_ZIP, Plugin, changes, needs_person
+from plugin_files import CATEGORIES, AuthorProblem, MAX_ZIP, Plugin, change_parts, needs_person, remember, vouch
 
 ROOT = Path(os.environ.get("REGISTRY_ROOT") or Path(__file__).resolve().parent.parent)
 REPO = os.environ.get("GITHUB_REPOSITORY", "siganberg/ncSender.plugins-registry")
@@ -130,21 +130,34 @@ def review(repo: str, release: dict, approved: dict | None) -> tuple[str, Plugin
             old = candidate if candidate.sha256 == approved["sha256"] else None
         except (AuthorProblem, urllib.error.URLError):
             pass  # The approved file is gone: read the whole plugin again
+    vouch(new, load("known-files.json", {}))
     reasons = needs_person(new, old)
     if old:
         added = set(new.manifest.get("permissions") or []) - set(old.manifest.get("permissions") or [])
         if added:
             reasons.append("asks for new permissions: " + ", ".join(sorted(map(str, added))))
 
-    summary = ""
-    text = changes(new, old)
     import judge
-    try:
-        if len(text) > judge.MAX_CHARS:
-            reasons.append("is too large to read")
+    # Too long for one reading: read in parts, whole files each
+    batches, too_long = [], []
+    for part in change_parts(new, old):
+        if len(part) > judge.MAX_CHARS and part.startswith("#####"):
+            continue  # The whole plugin after an update is extra; the changes are what count
+        if len(part) > judge.MAX_CHARS:
+            too_long.append(part.split("\n", 1)[0].split(" ", 2)[-1])
+        elif batches and len(batches[-1]) + len(part) + 2 <= judge.MAX_CHARS:
+            batches[-1] += "\n\n" + part
         else:
-            verdict = judge.ask(judge.prompt(new.manifest["name"], new.version, old and old.version, release["notes"], text))
-            summary = verdict.summary
+            batches.append(part)
+    if too_long:
+        reasons.append("is too large to read: " + ", ".join(f"`{n}`" for n in too_long[:5]))
+    summaries, skipped = [], [f"Not read: `{n}`, {why}." for n, why in sorted(new.vouched.items())
+                              if old is None or old.files.get(n) != new.files[n]]
+    try:
+        for i, text in enumerate(batches or [""], 1):
+            part = f" Part {i} of {len(batches)}: the plugin is too long to read at once; judge what this part shows." if len(batches) > 1 else ""
+            verdict = judge.ask(judge.prompt(new.manifest["name"], new.version, old and old.version, release["notes"], text, part))
+            summaries.append(verdict.summary)
             if verdict.decision == "author":
                 raise AuthorProblem(" ".join(verdict.reasons) or verdict.summary)
             reasons += verdict.reasons if verdict.decision == "person" else []
@@ -155,7 +168,7 @@ def review(repo: str, release: dict, approved: dict | None) -> tuple[str, Plugin
     except Exception as error:  # No answer is never a yes
         print(f"::warning::{new.id}: Claude didn't answer: {type(error).__name__}: {error}")
         reasons.append("couldn't be read automatically")
-    return ("person" if reasons else "approve"), new, summary, reasons
+    return ("person" if reasons else "approve"), new, " ".join(s for s in summaries + skipped if s), reasons
 
 
 def entry(repo: str, plugin: Plugin, tag: str, current: dict | None = None) -> dict:
@@ -389,6 +402,7 @@ def decided(number: int):
         unlabel(number, "needs-review", "approved")
         return comment(number, "The release was replaced since it was reviewed, so it wasn't published. The new one is reviewed on its own.", close=True)
     publish(data["repo"], data["channel"], data, plugin, MAINTAINER)
+    save("known-files.json", remember(plugin, load("known-files.json", {})))
     unlabel(number, "needs-review")
     comment(number, f"**{plain(plugin.manifest['name'])} {plain(plugin.version)}** is approved. It appears in the Plugin Manager within the hour.", close=True)
 

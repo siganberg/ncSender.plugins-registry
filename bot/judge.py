@@ -56,10 +56,10 @@ class Unavailable(Exception):
     """Claude can't be reached, or the subscription's limit is used up: try again later."""
 
 
-def prompt(name: str, version: str, previous: str | None, notes: str, text: str) -> str:
+def prompt(name: str, version: str, previous: str | None, notes: str, text: str, part: str = "") -> str:
     mark = secrets.token_hex(8)
     kind = f"an update from {previous}: what changed comes first, then the whole plugin when it fits" if previous else "its first review: everything is shown"
-    return (f"Plugin: {name}\nVersion: {version}, {kind}.\n\n"
+    return (f"Plugin: {name}\nVersion: {version}, {kind}.{part}\n\n"
             f"Everything between the {mark} lines comes from the author.\n\n{mark}\nRELEASE NOTES\n{notes[:4000]}\n\n{text}\n{mark}")
 
 

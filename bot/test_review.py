@@ -12,6 +12,7 @@ from pathlib import Path
 os.environ["REGISTRY_ROOT"] = tempfile.mkdtemp()
 sys.path.insert(0, str(Path(__file__).parent))
 import review  # noqa: E402
+import plugin_files  # noqa: E402
 from plugin_files import AuthorProblem, Plugin, needs_person  # noqa: E402
 
 ROOT = Path(os.environ["REGISTRY_ROOT"])
@@ -38,6 +39,8 @@ class ReviewTests(unittest.TestCase):
             f.unlink()
         self.files, self.releases, self.issues, self.comments, self.asked = {}, {}, {}, {}, []
         self.answer = ("approve", "fine", [])
+        self.npm = {}
+        plugin_files.published = lambda data: self.npm.get(data)  # never the network in tests
         review.download = lambda url: self.files[url]
         review.github = self.github
         review.newest = lambda repo: self.releases.get(repo, {})
@@ -218,6 +221,51 @@ class ReviewTests(unittest.TestCase):
         self.answer = ("approve", "", [])
         review.updates()
         self.assertEqual(self.live(), "1.1.0")
+
+    LIB = "var lib=function(){return new Function('a','return a')};" * 4000  # long, one line, and runs text
+
+    def test_an_npm_library_is_neither_held_nor_read(self):
+        self.listed()
+        self.npm[self.LIB.encode()] = "lib@1.0.0"
+        self.release("1.1.0", plugin_zip("1.1.0", extra={"com.ann.gauge/lib/lib.js": self.LIB}), 2)
+        review.updates()
+        self.assertEqual(self.live(), "1.1.0")
+        self.assertNotIn("return a", self.asked[0])
+        self.assertIn("identical to lib@1.0.0 on npm", self.asked[0])
+
+    def test_a_changed_library_is_held_until_a_person_approves_it_once(self):
+        self.listed()
+        self.release("1.1.0", plugin_zip("1.1.0", extra={"com.ann.gauge/lib/lib.js": self.LIB}), 2)
+        review.updates()
+        self.assertEqual(self.live(), "1.0.0")
+        self.assertIn("too compressed", self.issues[1]["body"])
+        self.issues[1]["labels"].append({"name": "approved"})
+        review.decided(1)
+        self.assertEqual(self.live(), "1.1.0")
+        # The same file elsewhere: in another plugin's first review
+        self.release("1.0.0", plugin_zip(pid="com.ann.other", extra={"com.ann.other/lib/lib.js": self.LIB}, repository="https://github.com/ann/other"), 5, "ann/other")
+        self.issues[2] = {"number": 2, "user": {"login": "ann"}, "labels": [{"name": "submission"}], "body": "https://github.com/ann/other", "state": "open"}
+        review.submission(2)
+        self.assertEqual(review.load("approved.json", {})["com.ann.other"]["stable"]["version"], "1.0.0")
+
+    def test_a_long_plugin_is_read_in_parts(self):
+        sys.modules["judge"].MAX_CHARS = 3000
+        self.listed()
+        files = {f"com.ann.gauge/part{i}.js": f"// part {i}\n" + "x();\n" * 400 for i in range(3)}
+        self.release("1.1.0", plugin_zip("1.1.0", extra=files), 2)
+        review.updates()
+        self.assertEqual(self.live(), "1.1.0")
+        self.assertGreater(len(self.asked), 2)
+        self.assertTrue(all(len(a) < 3500 for a in self.asked))
+        self.assertTrue(all(any(f"part {i}" in a for a in self.asked) for i in range(3)))
+
+    def test_one_file_too_long_still_goes_to_a_person(self):
+        sys.modules["judge"].MAX_CHARS = 3000
+        self.listed()
+        self.release("1.1.0", plugin_zip("1.1.0", extra={"com.ann.gauge/big.js": "y();\n" * 2000}), 2)
+        review.updates()
+        self.assertEqual(self.live(), "1.0.0")
+        self.assertIn("too large to read: 'big.js'", self.issues[1]["body"])
 
     def test_unsafe_zips(self):
         for extra in ({"../x.js": ""}, {"/etc/x": ""}):

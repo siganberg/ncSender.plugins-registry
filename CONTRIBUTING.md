@@ -44,7 +44,8 @@ A release is approved as one exact file. Don't replace the `.zip` of a published
 It reads the code and never runs it. Make it easy to read:
 
 - Ship readable code. Compressed or bundled code you wrote yourself has to wait for a person.
-- Put libraries in the zip. Don't load code from the internet, and don't use `eval` or `new Function`.
+- Put libraries in the zip, unchanged from their npm release: the bot recognises them and doesn't need to read them.
+  Don't load code from the internet, and don't use `eval` or `new Function` in your own code.
 - Send data only where the plugin's purpose explains it.
 - Don't move the machine, start the spindle or change `$` settings without the user asking.
 - Keep `repository` in `manifest.json` on your own GitHub account.
