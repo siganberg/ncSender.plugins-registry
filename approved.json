@@ -260,7 +260,7 @@
       "assetId": 722925173,
       "minAppVersion": "2.0.88",
       "approvedAt": "2026-12-05T00:44:37Z",
-      "by": "baseline"
+      "by": "bot"
     }
   },
   "com.tmuka.drag-knife": {
@@ -325,13 +325,13 @@
   },
   "com.yourname.machinewarmup": {
     "stable": {
-      "version": "0.4.3",
-      "sha256": "aa740e106f233da604d93d67a8ff60262b8432b03f48bc9123afddf87ac7a7df",
-      "url": "https://github.com/Gedas-dev/ncsender-plugin-machine-warmup/releases/download/v0.4.3/com.yourname.machinewarmup_v0.4.3.zip",
-      "tag": "v0.4.3",
-      "assetId": 833158847,
+      "version": "0.4.5",
+      "sha256": "a4e3e7261db2de075d5a229a73cb2846e6ebf0d20a5ebd90bf6a8ddae9bc51f1",
+      "url": "https://github.com/Gedas-dev/ncsender-plugin-machine-warmup/releases/download/v0.4.5/com.yourname.machinewarmup_v0.4.5.zip",
+      "tag": "v0.4.5",
+      "assetId": 836056042,
       "minAppVersion": "2.0.225",
-      "approvedAt": "2026-12-05T08:37:04Z",
+      "approvedAt": "2026-12-05T09:50:10Z",
       "by": "bot"
     }
   },

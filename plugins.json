@@ -454,7 +454,7 @@
     "author": "Gedas-dev",
     "description": "Warms up the spindle and the X, Y and Z motors before a job. The spindle ramps from a start to an end RPM; the machine homes, goes to the center and traces an X pattern to the four corners and back, ramping the feed, with optional Z plunges. Travel, homing direction, speeds and laser mode are read from the firmware.",
     "category": "utility",
-    "version": "0.4.3",
+    "version": "0.4.5",
     "iconUrl": "https://raw.githubusercontent.com/Gedas-dev/ncsender-plugin-machine-warmup/v0.4.3/icon.png",
     "repository": "https://github.com/Gedas-dev/ncsender-plugin-machine-warmup",
     "releaseUrl": "https://github.com/Gedas-dev/ncsender-plugin-machine-warmup/releases",
