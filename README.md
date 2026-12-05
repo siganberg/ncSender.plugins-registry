@@ -19,7 +19,7 @@ show up in the same place when the author publishes a new release.
 ## Available plugins
 
 <!-- plugins:start -->
-28 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
+29 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
 
 ### Tool changers
 
@@ -208,6 +208,14 @@ G-code reference, line explainer, and toolpath navigator in one. Type ?keyword i
 <b><a href="https://github.com/stmoha/ncsender-plugin-ha-switches">HA Devices</a></b><br>
 <sub>by stmoha · Community and Pro · <a href="https://github.com/stmoha/ncsender-plugin-ha-switches/releases">releases</a></sub><br>
 Switch Home Assistant devices (chiller, air assist, dust collector, lights, even the controller&#x27;s power) from ncSender, with their live on/off state. Works with the controller off or a job paused. Optional hold-to-press and slow-device waits per switch. Needs the ha-ncsender Home Assistant integration v0.5.0+.
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><a href="https://github.com/Gedas-dev/ncsender-plugin-machine-warmup"><img src="https://raw.githubusercontent.com/Gedas-dev/ncsender-plugin-machine-warmup/v0.4.3/icon.png" width="56" height="56" alt=""></a></td>
+<td>
+<b><a href="https://github.com/Gedas-dev/ncsender-plugin-machine-warmup">Machine Warmup</a></b><br>
+<sub>by Gedas-dev · Pro only · <a href="https://github.com/Gedas-dev/ncsender-plugin-machine-warmup/releases">releases</a></sub><br>
+Warms up the spindle and the X, Y and Z motors before a job. The spindle ramps from a start to an end RPM; the machine homes, goes to the center and traces an X pattern to the four corners and back, ramping the feed, with optional Z plunges. Travel, homing direction, speeds and laser mode are read from the firmware.
 </td>
 </tr>
 <tr>
