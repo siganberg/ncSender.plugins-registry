@@ -266,12 +266,11 @@ For ncSender kiosks: syncs a folder of your Vaultix cloud drive with the file ma
 1. Write the plugin: see the [plugin developer guide](https://docs.ncsender.xyz/plugin-dev/).
 2. Publish a release with the plugin `.zip` attached: see
    [Publishing](https://docs.ncsender.xyz/plugin-dev/publishing/).
-3. Open a pull request that adds your entry to `plugins.json`: see
-   [CONTRIBUTING.md](./CONTRIBUTING.md) for the fields.
+3. [**Submit it**](https://github.com/siganberg/ncSender.plugins-registry/issues/new?template=submit-plugin.yml): paste the link to your repository.
+   A bot reviews it and answers there. See [CONTRIBUTING.md](./CONTRIBUTING.md) for what it looks for.
 
-A new release does not need a pull request here. ncSender reads the latest
-release from your repository, so update your entry only when a field is wrong,
-`minAppVersion` goes up, or the supported platforms change.
+You don't submit new releases: the bot finds each one on GitHub, reviews it and
+publishes it. Until then users keep the version they have.
 
 ## Help
 
