@@ -75,10 +75,13 @@ class ReviewTests(unittest.TestCase):
         self.releases.setdefault(repo, {})[channel] = {"version": version, "tag": f"v{version}", "beta": False, "url": url, "assetId": asset,
                                                        "notes": "", "page": f"https://github.com/{repo}/releases/tag/v{version}"}
 
-    def listed(self, repo="ann/gauge", pid="com.ann.gauge"):
+    def listed(self, repo="ann/gauge", pid="com.ann.gauge", by="bot"):
         review.save("plugins.json", [{"id": pid, "name": "Gauge", "author": "Ann", "description": "d", "version": "1.0.0", "repository": f"https://github.com/{repo}"}])
         self.release("1.0.0", plugin_zip(pid=pid), 1, repo)
         review.baseline()
+        approved = review.load("approved.json", {})
+        approved[pid]["stable"]["by"] = by
+        review.save("approved.json", approved)
 
     def live(self, pid="com.ann.gauge"):
         return review.load("approved.json", {}).get(pid, {}).get("stable", {}).get("version")
@@ -199,6 +202,22 @@ class ReviewTests(unittest.TestCase):
         self.release("1.0.0", plugin_zip(pid="com.ann.other", repository="https://github.com/bob/copy"), 6, "bob/copy")
         self.submit("bob", "bob/copy")
         self.assertIn("already used", self.comments[1][-1]["body"])
+
+    def test_a_live_plugin_is_read_once_and_can_be_taken_out(self):
+        self.listed(by="baseline")
+        self.answer = ("person", "", ["odd"])
+        review.updates()
+        review.updates()
+        self.assertEqual((len(self.issues), self.live()), (1, "1.0.0"))
+        self.issues[1]["labels"].append({"name": "rejected"})
+        review.decided(1)
+        self.assertEqual(review.load("approved.json", {})["com.ann.gauge"], {"blocked": True})
+        review.updates()
+        self.assertIsNone(self.live())
+        self.release("1.1.0", plugin_zip("1.1.0"), 2)
+        self.answer = ("approve", "", [])
+        review.updates()
+        self.assertEqual(self.live(), "1.1.0")
 
     def test_unsafe_zips(self):
         for extra in ({"../x.js": ""}, {"/etc/x": ""}):

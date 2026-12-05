@@ -173,6 +173,10 @@ def entry(repo: str, plugin: Plugin, tag: str, current: dict | None = None) -> d
             "platforms": platforms or {"pro-v2": m.get("minAppVersion") or "2.0.0"}}
 
 
+def channels_of(plugin_id: str) -> dict[str, dict]:
+    return {k: v for k, v in load("approved.json", {}).get(plugin_id, {}).items() if k in ("stable", "beta")}
+
+
 def known_authors() -> set[str]:
     approved = load("approved.json", {})
     return {repo_path(p["repository"]).split("/")[0].lower() for p in load("plugins.json", []) if p["id"] in approved} | TRUSTED_OWNERS
@@ -180,7 +184,8 @@ def known_authors() -> set[str]:
 
 def publish(repo: str, channel: str, release: dict, plugin: Plugin, by: str):
     approved = load("approved.json", {})
-    approved.setdefault(plugin.id, {})[channel] = {
+    approved.setdefault(plugin.id, {}).pop("blocked", None)
+    approved[plugin.id][channel] = {
         "version": plugin.version, "sha256": plugin.sha256, "url": release["url"], "tag": release["tag"],
         "assetId": release["assetId"],
         "minAppVersion": plugin.manifest.get("minAppVersion") or "",
@@ -240,13 +245,18 @@ def updates():
             except (urllib.error.URLError, TimeoutError, judge.Unavailable) as error:  # Next run tries again
                 print(f"::warning::{listed['id']} {release['version']}: {error}")
                 waiting += [listed["id"]] if isinstance(error, judge.Unavailable) else []
+    if not waiting:
+        try:
+            read_one_unread()
+        except judge.Unavailable as error:
+            waiting.append(str(error))
     if waiting:
         sys.exit("Claude can't be reached. Waiting for it: " + ", ".join(waiting))  # A failed run emails the maintainer
 
 
 def update(listed: dict, repo: str, channel: str, release: dict):
     pid = listed["id"]
-    channels = load("approved.json", {}).get(pid, {})
+    channels = channels_of(pid)
     old = channels.get(channel)
     if str(release["assetId"]) in load("held.json", {}).get(pid, {}):
         return
@@ -274,6 +284,27 @@ def update(listed: dict, repo: str, channel: str, release: dict):
         "title": f"Review {listed['name']} {release['version']}", "labels": ["needs-review"], "assignees": [MAINTAINER],
         "body": report(listed["name"], plugin.version, release, summary, reasons, base) + marker(repo, channel, release, plugin)})
     hold(pid, release, "person", issue["number"])
+
+
+def read_one_unread():
+    """Plugins that were live before the bot: one a run, so the subscription isn't used up at once."""
+    for listed in load("plugins.json", []):
+        repo = repo_path(listed["repository"])
+        for channel, release in channels_of(listed["id"]).items():
+            if release["by"] != "baseline" or repo.split("/")[0] in TRUSTED_OWNERS:
+                continue
+            release = {"notes": "", "page": f"https://github.com/{repo}/releases/tag/{release['tag']}", **release}
+            decision, plugin, summary, reasons = review(repo, release, None)
+            print(f"{plugin.id} {plugin.version} (already live): {decision} {summary} {reasons}")
+            if decision == "person":
+                github(f"repos/{REPO}/issues", "POST", {
+                    "title": f"Review {listed['name']} {plugin.version} (already live)", "labels": ["needs-review"], "assignees": [MAINTAINER],
+                    "body": report(listed["name"], plugin.version, release, summary, reasons, None).replace(
+                        "Until then users don't see it.", "It was listed before the bot, so users have it now. `rejected` takes it out of the Plugin Manager.")
+                    + marker(repo, channel, release, plugin)})
+            approved = load("approved.json", {})
+            approved[plugin.id][channel]["by"] = "bot" if decision == "approve" else "baseline, asked"
+            return save("approved.json", approved)
 
 
 def submission(number: int):
@@ -342,6 +373,12 @@ def decided(number: int):
     data = json.loads(found[-1])
     if "rejected" in labels:
         hold(data["id"], data, "rejected", number)
+        approved = load("approved.json", {})
+        if any(c["assetId"] == data["assetId"] for c in channels_of(data["id"]).values()):
+            # It was live. `blocked` keeps the apps from looking for it anywhere else.
+            left = {k: c for k, c in channels_of(data["id"]).items() if c["assetId"] != data["assetId"]}
+            approved[data["id"]] = left or {"blocked": True}
+            save("approved.json", approved)
         unlabel(number, "needs-review")
         return comment(number, "Not published. A new release is reviewed again.", close=True)
     try:
