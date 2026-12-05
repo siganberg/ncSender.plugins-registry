@@ -4,7 +4,7 @@ name: Review plugins
 # Plugins are only read here, never run.
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17,47 * * * *'
   workflow_dispatch:
   issues:
     types: [opened, labeled]
