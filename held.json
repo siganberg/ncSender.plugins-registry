@@ -4,6 +4,11 @@
       "version": "0.1.5",
       "why": "person",
       "issue": 35
+    },
+    "841760696": {
+      "version": "0.1.6",
+      "why": "person",
+      "issue": 36
     }
   },
   "com.yourname.machinewarmup": {
