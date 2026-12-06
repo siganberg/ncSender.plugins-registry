@@ -1,0 +1,17 @@
+{
+  "39a7232f1c364d2c4bdcc5c64ead55e640281b50f9d8d553f9f49c9f3f2f389c": {
+    "file": "lib/nccut2d.js",
+    "plugin": "com.tmuka.nccut2d",
+    "version": "0.1.5"
+  },
+  "27fc2a057a00f92a4334ad06e17dbd7259912954e9fb7f76400bcca5fd190a9c": {
+    "file": "lib/pdf.min.mjs",
+    "plugin": "com.tmuka.nccut2d",
+    "version": "0.1.5"
+  },
+  "1baa1844c89c80a5b2797c916e75ab29254be46d8e9cb53cb6364d7aad84be36": {
+    "file": "lib/pdf.worker.min.mjs",
+    "plugin": "com.tmuka.nccut2d",
+    "version": "0.1.5"
+  }
+}
