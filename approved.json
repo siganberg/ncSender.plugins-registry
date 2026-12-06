@@ -301,13 +301,13 @@
   },
   "com.tmuka.nccut2d": {
     "stable": {
-      "version": "0.1.5",
-      "sha256": "990f622b0054f5d5357dc55a9a4a4133fba601194ed652ea0ec211d112647e7a",
-      "url": "https://github.com/tmuka/ncsender-plugin-nccut2d/releases/download/v0.1.5/com.tmuka.nccut2d_v0.1.5.zip",
-      "tag": "v0.1.5",
-      "assetId": 841621596,
+      "version": "0.1.6",
+      "sha256": "5a823aa741ba6fac32c1188c7b2b9f3a2cabc678a2af4ad9258b346eca01ca3c",
+      "url": "https://github.com/tmuka/ncsender-plugin-nccut2d/releases/download/v0.1.6/com.tmuka.nccut2d_v0.1.6.zip",
+      "tag": "v0.1.6",
+      "assetId": 841760696,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-06T20:05:20Z",
+      "approvedAt": "2026-12-06T20:06:28Z",
       "by": "siganberg"
     }
   },

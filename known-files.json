@@ -13,5 +13,10 @@
     "file": "lib/pdf.worker.min.mjs",
     "plugin": "com.tmuka.nccut2d",
     "version": "0.1.5"
+  },
+  "d6a3ad0e82becde9d0fb01f7ec00705a057f8399c89163c07edd23d27a0b9dc2": {
+    "file": "lib/nccut2d.js",
+    "plugin": "com.tmuka.nccut2d",
+    "version": "0.1.6"
   }
 }
