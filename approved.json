@@ -181,13 +181,13 @@
   },
   "com.ncsender.quickcut": {
     "stable": {
-      "version": "0.2.12",
-      "sha256": "011600604802606be037d2f0c747b838677aa45ce82de5d65a536b59a348b76b",
-      "url": "https://github.com/siganberg/ncsender-plugin-quickcut/releases/download/v0.2.12/com.ncsender.quickcut_v0.2.12.zip",
-      "tag": "v0.2.12",
-      "assetId": 840888643,
+      "version": "0.2.13",
+      "sha256": "8fe10e3ece23c4e435da0281b05ccb22197ec9578365be73df6cd931f808a752",
+      "url": "https://github.com/siganberg/ncsender-plugin-quickcut/releases/download/v0.2.13/com.ncsender.quickcut_v0.2.13.zip",
+      "tag": "v0.2.13",
+      "assetId": 841279774,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-06T12:55:05Z",
+      "approvedAt": "2026-12-06T14:55:47Z",
       "by": "bot"
     }
   },
