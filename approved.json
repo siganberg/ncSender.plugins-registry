@@ -133,14 +133,14 @@
   },
   "com.ncsender.manualtoolchange": {
     "stable": {
-      "version": "0.1.56",
-      "sha256": "73a40b473192cd26aef2a7f16e05bcc0101f456746e0d05d17fe5ccfa0e268a6",
-      "url": "https://github.com/siganberg/ncsender-plugin-manualtoolchanger/releases/download/v0.1.56/com.ncsender.manualtoolchange_v0.1.56.zip",
-      "tag": "v0.1.56",
-      "assetId": 834312057,
+      "version": "0.1.57",
+      "sha256": "5eca0bfc2d7fba7362f41b1b72b03fff886f383093f53111c84943663038159d",
+      "url": "https://github.com/siganberg/ncsender-plugin-manualtoolchanger/releases/download/v0.1.57/com.ncsender.manualtoolchange_v0.1.57.zip",
+      "tag": "v0.1.57",
+      "assetId": 842900329,
       "minAppVersion": "2.0.175",
-      "approvedAt": "2026-12-05T00:44:26Z",
-      "by": "baseline"
+      "approvedAt": "2026-12-06T22:59:12Z",
+      "by": "bot"
     }
   },
   "com.ncsender.nccam": {
