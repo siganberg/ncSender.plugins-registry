@@ -227,6 +227,18 @@
       "by": "baseline"
     }
   },
+  "com.ncsender.tiling": {
+    "stable": {
+      "version": "0.1.0",
+      "sha256": "9545bd26b708889d01b878ea5af230950fa18b98845890245ca34138d9ea7c51",
+      "url": "https://github.com/siganberg/ncsender-plugin-tiling/releases/download/v0.1.0/com.ncsender.tiling_v0.1.0.zip",
+      "tag": "v0.1.0",
+      "assetId": 847417972,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-07T21:19:34Z",
+      "by": "bot"
+    }
+  },
   "com.ncsender.vaultix": {
     "stable": {
       "version": "0.1.2",
