@@ -462,5 +462,21 @@
     "platforms": {
       "pro-v2": "2.0.316"
     }
+  },
+  {
+    "id": "com.ncsender.tiling",
+    "name": "Tiling (Beta)",
+    "author": "Francis Marasigan",
+    "description": "Cut a job bigger than your machine in tiles. The program is split along X or Y into pieces that fit the machine travel, with an overlap both tiles cut so the seams join cleanly. Slide the board between tiles; locator holes line each tile up with the last, on dowel pins or found with the 3D probe, which also corrects for a board that sits turned. Beta.",
+    "category": "gcode-generator",
+    "version": "0.1.0",
+    "iconUrl": "https://raw.githubusercontent.com/siganberg/ncsender-plugin-tiling/main/logo.png",
+    "repository": "https://github.com/siganberg/ncsender-plugin-tiling",
+    "releaseUrl": "https://github.com/siganberg/ncsender-plugin-tiling/releases",
+    "minAppVersion": "2.0.88",
+    "platforms": {
+      "v2": "2.0.88",
+      "pro-v2": "2.0.149"
+    }
   }
 ]
