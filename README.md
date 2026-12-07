@@ -19,7 +19,7 @@ show up in the same place when the author publishes a new release.
 ## Available plugins
 
 <!-- plugins:start -->
-29 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
+30 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
 
 ### Tool changers
 
@@ -147,6 +147,14 @@ Replicate loaded G-code program in a grid pattern for batch production.
 <b><a href="https://github.com/stmoha/ncsender-plugin-rotary-cam">Rotary CAM (Beta)</a></b><br>
 <sub>by stmoha · Community and Pro · <a href="https://github.com/stmoha/ncsender-plugin-rotary-cam/releases">releases</a></sub><br>
 Simultaneous 4th-axis CAM for a rotary parallel to X: open an STL or STEP part, rough it in spiral layers, finish it with a continuous ball-mill spiral around A, clean up under overhangs with indexed passes, and simulate it against the stock before loading the G-code. Uses your Tool Library; posts grblHAL G-code. Beta.
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><a href="https://github.com/siganberg/ncsender-plugin-tiling"><img src="https://raw.githubusercontent.com/siganberg/ncsender-plugin-tiling/main/logo.png" width="56" height="56" alt=""></a></td>
+<td>
+<b><a href="https://github.com/siganberg/ncsender-plugin-tiling">Tiling (Beta)</a></b><br>
+<sub>by Francis Marasigan · Community and Pro · <a href="https://github.com/siganberg/ncsender-plugin-tiling/releases">releases</a></sub><br>
+Cut a job bigger than your machine in tiles. The program is split along X or Y into pieces that fit the machine travel, with an overlap both tiles cut so the seams join cleanly. Slide the board between tiles; locator holes line each tile up with the last, on dowel pins or found with the 3D probe, which also corrects for a board that sits turned. Beta.
 </td>
 </tr>
 </table>
