@@ -310,7 +310,7 @@
     "author": "Gedas-dev / Daryl",
     "description": "Live vacuum-table pressure from a WiFi ESP32 gauge: a dial under Tools, a floating gauge panel on the main screen, and a low-vacuum check that can warn, pause or stop the job.",
     "category": "utility",
-    "version": "1.11.5",
+    "version": "1.11.6",
     "iconUrl": "https://raw.githubusercontent.com/Gedas-dev/ncsender-plugin-vacuum-gauge/main/plugin/icon.png",
     "repository": "https://github.com/Gedas-dev/ncsender-plugin-vacuum-gauge",
     "releaseUrl": "https://github.com/Gedas-dev/ncsender-plugin-vacuum-gauge/releases",
