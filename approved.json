@@ -38,13 +38,13 @@
   "com.community.shellydustextractor": {
     "stable": {
       "version": "0.10.1",
-      "sha256": "60049c4f6270a97ebdcbfe961fd693dc7ec65bd24e6cc6b20cff6e6dbb3ab4e6",
+      "sha256": "dfcd8e0f443b6aff5bba6d9c6e61386f4ab7114312479151c8c75b2c153b859d",
       "url": "https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases/download/v0.10.1/com.community.shellydustextractor_v0.10.1.zip",
       "tag": "v0.10.1",
-      "assetId": 847760340,
+      "assetId": 852102838,
       "minAppVersion": "2.0.225",
-      "approvedAt": "2026-12-07T23:12:55Z",
-      "by": "bot"
+      "approvedAt": "2026-12-08T20:40:36Z",
+      "by": "siganberg"
     }
   },
   "com.ncsender.3dmesh": {
