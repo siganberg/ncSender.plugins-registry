@@ -114,7 +114,7 @@ Design spur gears, a rack and pinion or a ring gear, and cut them from ncSender:
 <td>
 <b><a href="https://github.com/siganberg/ncsender-plugin-nccam">ncCAM (Beta)</a></b><br>
 <sub>by Francis Marasigan · Community and Pro · <a href="https://github.com/siganberg/ncsender-plugin-nccam/releases">releases</a></sub><br>
-Turns a 3D part (STEP, STL or 3MF) into G-code: finds the pockets, holes, steps, threads, chamfers and outline, picks end mills, drills, thread mills and V-bits from your Tool Library, and sets speeds and feeds for the material. 2.5D parts cut from the top; curved 3D parts get roughing and ball-end finishing. Resize the part, preview the cut as material is removed, then load it into ncSender or save it to File Manager. Beta.
+Turns a 3D part (STEP, STL or 3MF) into G-code: finds the pockets, holes, steps, threads, chamfers and outline, picks end mills, drills, thread mills and V-bits from your Tool Library, and sets speeds and feeds for the material. 2.5D parts cut from the top; curved 3D parts get roughing and ball-end finishing. Or open a drawing (SVG or DXF) and the tool traces its lines to the depth you set. Resize the part, preview the cut as material is removed, then load it into ncSender or save it to File Manager. Beta.
 </td>
 </tr>
 <tr>
