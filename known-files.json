@@ -23,5 +23,10 @@
     "file": "lib/nccut2d.js",
     "plugin": "com.tmuka.nccut2d",
     "version": "0.1.8"
+  },
+  "e2ca538199836173959cc75780d60111b0c4a5499a8a5c295fc104535ec55dbe": {
+    "file": "lib/nccut2d.js",
+    "plugin": "com.tmuka.nccut2d",
+    "version": "0.1.9"
   }
 }

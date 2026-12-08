@@ -313,13 +313,13 @@
   },
   "com.tmuka.nccut2d": {
     "stable": {
-      "version": "0.1.8",
-      "sha256": "61236e6c4a7b40b622f05b640ff280f4ade44d531a02439d1e848d68452585f5",
-      "url": "https://github.com/tmuka/ncsender-plugin-nccut2d/releases/download/v0.1.8/com.tmuka.nccut2d_v0.1.8.zip",
-      "tag": "v0.1.8",
-      "assetId": 848450865,
+      "version": "0.1.9",
+      "sha256": "a40e4d1036cae8f1932ebc4909a1b01d76096642f07b5ecfcb6a6ec6c3449e54",
+      "url": "https://github.com/tmuka/ncsender-plugin-nccut2d/releases/download/v0.1.9/com.tmuka.nccut2d_v0.1.9.zip",
+      "tag": "v0.1.9",
+      "assetId": 848595025,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-08T04:59:25Z",
+      "approvedAt": "2026-12-08T04:59:40Z",
       "by": "siganberg"
     }
   },
