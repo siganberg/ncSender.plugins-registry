@@ -1,4 +1,11 @@
 {
+  "com.community.shellydustextractor": {
+    "852102838": {
+      "version": "0.10.1",
+      "why": "person",
+      "issue": 39
+    }
+  },
   "com.tmuka.nccut2d": {
     "841621596": {
       "version": "0.1.5",

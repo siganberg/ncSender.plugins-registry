@@ -350,12 +350,12 @@
   "community.vacuum-gauge": {
     "stable": {
       "version": "1.11.5",
-      "sha256": "c80a08ac92e16c19797bc17394a4f4cf91dc82abf4752fb5b43433b08de1e528",
+      "sha256": "eb723291913039b00d954a1856115c2531d37ac58838ceb50f2fb8330825ae83",
       "url": "https://github.com/Gedas-dev/ncsender-plugin-vacuum-gauge/releases/download/v1.11.5/community.vacuum-gauge_v1.11.5.zip",
       "tag": "v1.11.5",
-      "assetId": 847760468,
+      "assetId": 852102822,
       "minAppVersion": "2.0.225",
-      "approvedAt": "2026-12-07T23:12:43Z",
+      "approvedAt": "2026-12-08T20:20:25Z",
       "by": "bot"
     }
   }
