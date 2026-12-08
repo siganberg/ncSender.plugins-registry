@@ -145,13 +145,13 @@
   },
   "com.ncsender.nccam": {
     "stable": {
-      "version": "0.1.12",
-      "sha256": "f8c155c0fee2bf1871c4c182eee1e121c44863bb6f4f0bc117db8a93c6257297",
-      "url": "https://github.com/siganberg/ncsender-plugin-nccam/releases/download/v0.1.12/com.ncsender.nccam_v0.1.12.zip",
-      "tag": "v0.1.12",
-      "assetId": 841588985,
+      "version": "0.1.13",
+      "sha256": "927e38dd940b2fd3e70deaa32717d041d3e208987c8c7bab3d37b8f7b24fd61e",
+      "url": "https://github.com/siganberg/ncsender-plugin-nccam/releases/download/v0.1.13/com.ncsender.nccam_v0.1.13.zip",
+      "tag": "v0.1.13",
+      "assetId": 848848228,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-06T16:26:28Z",
+      "approvedAt": "2026-12-08T05:15:53Z",
       "by": "bot"
     }
   },
