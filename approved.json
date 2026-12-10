@@ -73,14 +73,14 @@
   },
   "com.ncsender.autofit": {
     "stable": {
-      "version": "0.1.0",
-      "sha256": "ef39a9457eb3aa1748143a9ca78ac3dc247c27f4f62eb5f483399f6ec124faf6",
-      "url": "https://github.com/siganberg/ncsender-plugin-autofit/releases/download/v0.1.0/com.ncsender.autofit_v0.1.0.zip",
-      "tag": "v0.1.0",
-      "assetId": 829547360,
+      "version": "0.1.1",
+      "sha256": "301755202ecb1ffc7c5bd4dfd6d9ac067fd5facca4ad0b1237e360c0491462dc",
+      "url": "https://github.com/siganberg/ncsender-plugin-autofit/releases/download/v0.1.1/com.ncsender.autofit_v0.1.1.zip",
+      "tag": "v0.1.1",
+      "assetId": 861741420,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-05T00:44:40Z",
-      "by": "baseline"
+      "approvedAt": "2026-12-10T19:03:24Z",
+      "by": "bot"
     }
   },
   "com.ncsender.boxjoints": {
