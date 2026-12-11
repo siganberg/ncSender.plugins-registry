@@ -133,13 +133,13 @@
   },
   "com.ncsender.manualtoolchange": {
     "stable": {
-      "version": "0.1.57",
-      "sha256": "5eca0bfc2d7fba7362f41b1b72b03fff886f383093f53111c84943663038159d",
-      "url": "https://github.com/siganberg/ncsender-plugin-manualtoolchanger/releases/download/v0.1.57/com.ncsender.manualtoolchange_v0.1.57.zip",
-      "tag": "v0.1.57",
-      "assetId": 842900329,
+      "version": "0.1.58",
+      "sha256": "f929ac87879d5d8d2fdcd0125ca101aeb5e0291bd8574c74be1dff0e97297a67",
+      "url": "https://github.com/siganberg/ncsender-plugin-manualtoolchanger/releases/download/v0.1.58/com.ncsender.manualtoolchange_v0.1.58.zip",
+      "tag": "v0.1.58",
+      "assetId": 867782807,
       "minAppVersion": "2.0.175",
-      "approvedAt": "2026-12-06T22:59:12Z",
+      "approvedAt": "2026-12-11T23:48:05Z",
       "by": "bot"
     }
   },
@@ -169,14 +169,14 @@
   },
   "com.ncsender.pneumaticatc": {
     "stable": {
-      "version": "0.1.69",
-      "sha256": "1509b9d5c9699df260c8fd598bbb13d4e51ff3ff0a6503e7bcda2834454415ac",
-      "url": "https://github.com/siganberg/ncsender-plugin-pneumaticatc/releases/download/v0.1.69/com.ncsender.pneumaticatc_v0.1.69.zip",
-      "tag": "v0.1.69",
-      "assetId": 834253001,
+      "version": "0.1.70",
+      "sha256": "7cf2d3d098663a46e69ecd6c825db09d5b2ba500439b4f662e6ef634555a2be7",
+      "url": "https://github.com/siganberg/ncsender-plugin-pneumaticatc/releases/download/v0.1.70/com.ncsender.pneumaticatc_v0.1.70.zip",
+      "tag": "v0.1.70",
+      "assetId": 867783830,
       "minAppVersion": "2.0.182",
-      "approvedAt": "2026-12-05T00:44:30Z",
-      "by": "baseline"
+      "approvedAt": "2026-12-11T23:48:07Z",
+      "by": "bot"
     }
   },
   "com.ncsender.quickcut": {
@@ -193,14 +193,14 @@
   },
   "com.ncsender.rapidchangeatc": {
     "stable": {
-      "version": "0.1.82",
-      "sha256": "6a9e905276c3e2327bb55ef9f29205dfce3a6c39248ed0c8fd581b75d551a955",
-      "url": "https://github.com/siganberg/ncsender-plugin-rapidchangeatc/releases/download/v0.1.82/com.ncsender.rapidchangeatc_v0.1.82.zip",
-      "tag": "v0.1.82",
-      "assetId": 834252924,
+      "version": "0.1.83",
+      "sha256": "91c5708a8a9115908f62150eafaf474aabb802ba5d91800a81eb87b362be250f",
+      "url": "https://github.com/siganberg/ncsender-plugin-rapidchangeatc/releases/download/v0.1.83/com.ncsender.rapidchangeatc_v0.1.83.zip",
+      "tag": "v0.1.83",
+      "assetId": 867782674,
       "minAppVersion": "2.0.175",
-      "approvedAt": "2026-12-05T00:44:25Z",
-      "by": "baseline"
+      "approvedAt": "2026-12-11T23:48:04Z",
+      "by": "bot"
     }
   },
   "com.ncsender.replicator": {
