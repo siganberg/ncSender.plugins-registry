@@ -167,7 +167,7 @@
     "author": "Francis Marasigan",
     "description": "Pneumatic automatic tool changer workflow. Uses a single aux output to clamp/unclamp the collet. Beta — for testing only.",
     "category": "tool-changer",
-    "version": "0.1.70",
+    "version": "0.1.71",
     "iconUrl": "https://raw.githubusercontent.com/siganberg/ncsender-plugin-pneumaticatc/main/logo.png",
     "repository": "https://github.com/siganberg/ncsender-plugin-pneumaticatc",
     "releaseUrl": "https://github.com/siganberg/ncsender-plugin-pneumaticatc/releases",
