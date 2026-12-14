@@ -251,6 +251,18 @@
       "by": "baseline"
     }
   },
+  "com.stmoha.quicklaser": {
+    "stable": {
+      "version": "0.5.5",
+      "sha256": "e2c586c9fd7e34f1232f7b9a0b994d7988f9504c0f83855589e842d91ca53382",
+      "url": "https://github.com/stmoha/ncsender-plugin-quicklaser/releases/download/v0.5.5/com.stmoha.quicklaser_0.5.5.zip",
+      "tag": "v0.5.5",
+      "assetId": 877655496,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-14T16:51:28Z",
+      "by": "siganberg"
+    }
+  },
   "com.tmuka.carved-box": {
     "stable": {
       "version": "0.9.0",

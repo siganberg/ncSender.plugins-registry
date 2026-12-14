@@ -28,5 +28,25 @@
     "file": "lib/nccut2d.js",
     "plugin": "com.tmuka.nccut2d",
     "version": "0.1.9"
+  },
+  "dbd6e277a2c926a3885fe2dae4d95a453bc3ccf57762922475ae7fdfd751e400": {
+    "file": "config.html",
+    "plugin": "com.stmoha.quicklaser",
+    "version": "0.5.5"
+  },
+  "f471dfcef2ff2037c226baa9e7538c6bee1f0e97eb5c0729dd893193a4e4530d": {
+    "file": "lib/quickcut-gcode.cjs",
+    "plugin": "com.stmoha.quicklaser",
+    "version": "0.5.5"
+  },
+  "3715390d42ed0def69f61bcf62cde7044cb3fa08d33c9ddaad39b53dc1f2cb04": {
+    "file": "vendor/opentype.min.js",
+    "plugin": "com.stmoha.quicklaser",
+    "version": "0.5.5"
+  },
+  "f6157c72ac9b3f51cdead426335688a027b12405d9d6a4daadd38a676b2d7ff2": {
+    "file": "vendor/quill.js",
+    "plugin": "com.stmoha.quicklaser",
+    "version": "0.5.5"
   }
 }

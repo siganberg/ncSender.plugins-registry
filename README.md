@@ -19,7 +19,7 @@ show up in the same place when the author publishes a new release.
 ## Available plugins
 
 <!-- plugins:start -->
-30 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
+31 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
 
 ### Tool changers
 
@@ -131,6 +131,14 @@ Turns a 2D drawing (DXF, SVG, PDF or Illustrator) into router G-code. Pick outsi
 <b><a href="https://github.com/siganberg/ncsender-plugin-quickcut">QuickCut</a></b><br>
 <sub>by Francis Marasigan · Pro only · <a href="https://github.com/siganberg/ncsender-plugin-quickcut/releases">releases</a></sub><br>
 G-code generator for common CNC ops — rectangles, circles, polygons, planer, jointer, and cutter (parting).
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><a href="https://github.com/stmoha/ncsender-plugin-quicklaser"><img src="https://raw.githubusercontent.com/stmoha/ncsender-plugin-quicklaser/v0.5.5/quicklaser/logo.png" width="56" height="56" alt=""></a></td>
+<td>
+<b><a href="https://github.com/stmoha/ncsender-plugin-quicklaser">QuickLaser (Beta)</a></b><br>
+<sub>by stmoha (based on QuickCut by ncSender) · Community and Pro · <a href="https://github.com/stmoha/ncsender-plugin-quicklaser/releases">releases</a></sub><br>
+QuickCut&#x27;s laser version: cut, score and fill shapes, patterns and parting cuts with a laser, engrave formatted text, and burn a speed and power test grid. LightBurn-style, so Z never moves; power, feed, passes and beam width are set in the dialog. Built on QuickCut 0.2.15.
 </td>
 </tr>
 <tr>
