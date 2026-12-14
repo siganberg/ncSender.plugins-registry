@@ -253,13 +253,13 @@
   },
   "com.tmuka.carved-box": {
     "stable": {
-      "version": "0.8.0",
-      "sha256": "474796ce38d04db6621b025da08e18612e243621ef3055eda11f9fdf81f4f772",
-      "url": "https://github.com/tmuka/ncsender-plugin-carved-box/releases/download/v0.8.0/com.tmuka.carved-box_v0.8.0.zip",
-      "tag": "v0.8.0",
-      "assetId": 850767695,
+      "version": "0.9.0",
+      "sha256": "4b77e18f2f152f5e2ee6ef2f6253715b8ed9809aa12477cd001ccf6608abaaa9",
+      "url": "https://github.com/tmuka/ncsender-plugin-carved-box/releases/download/v0.9.0/com.tmuka.carved-box_v0.9.0.zip",
+      "tag": "v0.9.0",
+      "assetId": 879781966,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-08T14:21:40Z",
+      "approvedAt": "2026-12-14T13:43:16Z",
       "by": "bot"
     }
   },
@@ -325,13 +325,13 @@
   },
   "com.tmuka.spoilboard-toolbox": {
     "stable": {
-      "version": "0.5.25",
-      "sha256": "71fe67d2311bc6733462ff3537c2830ef5a2eb963fc4a6ba33db2cd74de293fc",
-      "url": "https://github.com/tmuka/ncsender-plugin-spoilboard-toolbox/releases/download/v0.5.25/com.tmuka.spoilboard-toolbox_v0.5.25.zip",
-      "tag": "v0.5.25",
-      "assetId": 841530002,
+      "version": "0.5.26",
+      "sha256": "cd0c938e9e014f900632b55ffd6ad602e83189c74ed320c9d06715fefc4065ed",
+      "url": "https://github.com/tmuka/ncsender-plugin-spoilboard-toolbox/releases/download/v0.5.26/com.tmuka.spoilboard-toolbox_v0.5.26.zip",
+      "tag": "v0.5.26",
+      "assetId": 879788711,
       "minAppVersion": "2.0.163",
-      "approvedAt": "2026-12-06T15:56:18Z",
+      "approvedAt": "2026-12-14T13:43:06Z",
       "by": "bot"
     }
   },
