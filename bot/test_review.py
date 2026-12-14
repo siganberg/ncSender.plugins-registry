@@ -259,13 +259,26 @@ class ReviewTests(unittest.TestCase):
         self.assertTrue(all(len(a) < 3500 for a in self.asked))
         self.assertTrue(all(any(f"part {i}" in a for a in self.asked) for i in range(3)))
 
-    def test_one_file_too_long_still_goes_to_a_person(self):
-        sys.modules["judge"].MAX_CHARS = 3000
+    def test_a_file_too_long_for_one_reading_is_read_in_pieces(self):
+        sys.modules["judge"].MAX_CHARS = 6000
         self.listed()
+        self.release("1.1.0", plugin_zip("1.1.0", extra={"com.ann.gauge/big.js": "y();\n" * 2000 + "z();\n"}), 2)
+        review.updates()
+        self.assertEqual(self.live(), "1.1.0")
+        self.assertTrue(all(len(a) < 6500 for a in self.asked))
+        self.assertTrue(any("big.js (piece 1 of" in a for a in self.asked))
+        self.assertTrue(any("z();" in a for a in self.asked))
+        # Every reading is told which files the release has
+        self.assertTrue(all("FILES IN THE RELEASE" in a and "big.js" in a for a in self.asked))
+
+    def test_missing_file_seen_in_one_part_goes_to_a_person_not_the_author(self):
+        sys.modules["judge"].MAX_CHARS = 6000
+        self.listed()
+        sys.modules["judge"].ask = lambda m: types.SimpleNamespace(decision="author", summary="s", reasons=["config.html is missing"])
         self.release("1.1.0", plugin_zip("1.1.0", extra={"com.ann.gauge/big.js": "y();\n" * 2000}), 2)
         review.updates()
         self.assertEqual(self.live(), "1.0.0")
-        self.assertIn("too large to read: 'big.js'", self.issues[1]["body"])
+        self.assertIn("config.html is missing", self.issues[1]["body"])
 
     def test_unsafe_zips(self):
         for extra in ({"../x.js": ""}, {"/etc/x": ""}):

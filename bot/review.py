@@ -110,6 +110,32 @@ def newest(repo: str) -> dict[str, dict]:
     return out
 
 
+def file_list(plugin: Plugin) -> str:
+    """Every file in the release, so the reviewer never takes one it isn't shown for missing."""
+    lines = [f"- {n} ({len(plugin.files[n]):,} bytes)" for n in sorted(plugin.files)]
+    return ("=== FILES IN THE RELEASE (all of them are present; pictures and other non-text files"
+            " are not shown, and a long file may be shown in pieces across several reviews)\n" + "\n".join(lines))
+
+
+def pieces(part: str, room: int) -> list[str]:
+    """A file's text in pieces of at most `room` characters, split between lines, each labelled."""
+    if len(part) <= room:
+        return [part]
+    head, _, body = part.partition("\n")
+    chunks, cur = [], ""
+    for line in body.splitlines(keepends=True):
+        while len(line) > room - 200:  # a single very long line
+            if cur:
+                chunks.append(cur); cur = ""
+            chunks.append(line[:room - 200]); line = line[room - 200:]
+        if len(cur) + len(line) > room - 200:
+            chunks.append(cur); cur = ""
+        cur += line
+    if cur:
+        chunks.append(cur)
+    return [f"{head} (piece {i} of {len(chunks)})\n{c}" for i, c in enumerate(chunks, 1)]
+
+
 def review(repo: str, release: dict, approved: dict | None) -> tuple[str, Plugin, str, list[str]]:
     """(approve | person, plugin, summary, reasons). Raises AuthorProblem."""
     new = Plugin(download(release["url"]))
@@ -138,26 +164,29 @@ def review(repo: str, release: dict, approved: dict | None) -> tuple[str, Plugin
             reasons.append("asks for new permissions: " + ", ".join(sorted(map(str, added))))
 
     import judge
-    # Too long for one reading: read in parts, whole files each
-    batches, too_long = [], []
+    # Too long for one reading: read in parts. Files are kept whole when they
+    # fit; a file longer than one reading is read in pieces, so nothing is left out.
+    room = judge.MAX_CHARS - len(file_list(new)) - 2000
+    batches = []
     for part in change_parts(new, old):
-        if len(part) > judge.MAX_CHARS and part.startswith("#####"):
+        if len(part) > room and part.startswith("#####"):
             continue  # The whole plugin after an update is extra; the changes are what count
-        if len(part) > judge.MAX_CHARS:
-            too_long.append(part.split("\n", 1)[0].split(" ", 2)[-1])
-        elif batches and len(batches[-1]) + len(part) + 2 <= judge.MAX_CHARS:
-            batches[-1] += "\n\n" + part
-        else:
-            batches.append(part)
-    if too_long:
-        reasons.append("is too large to read: " + ", ".join(f"`{n}`" for n in too_long[:5]))
+        for piece in pieces(part, room):
+            if batches and len(batches[-1]) + len(piece) + 2 <= room:
+                batches[-1] += "\n\n" + piece
+            else:
+                batches.append(piece)
     summaries, skipped = [], [f"Not read: `{n}`, {why}." for n, why in sorted(new.vouched.items())
                               if old is None or old.files.get(n) != new.files[n]]
     try:
         for i, text in enumerate(batches or [""], 1):
             part = f" Part {i} of {len(batches)}: the plugin is too long to read at once; judge what this part shows." if len(batches) > 1 else ""
-            verdict = judge.ask(judge.prompt(new.manifest["name"], new.version, old and old.version, release["notes"], text, part))
+            verdict = judge.ask(judge.prompt(new.manifest["name"], new.version, old and old.version, release["notes"],
+                                             file_list(new) + "\n\n" + text, part))
             summaries.append(verdict.summary)
+            if verdict.decision == "author" and len(batches) > 1:
+                # One part can't see the rest: what looks missing may be in another part
+                verdict.decision = "person"
             if verdict.decision == "author":
                 raise AuthorProblem(" ".join(verdict.reasons) or verdict.summary)
             reasons += verdict.reasons if verdict.decision == "person" else []
@@ -168,6 +197,7 @@ def review(repo: str, release: dict, approved: dict | None) -> tuple[str, Plugin
     except Exception as error:  # No answer is never a yes
         print(f"::warning::{new.id}: Claude didn't answer: {type(error).__name__}: {error}")
         reasons.append("couldn't be read automatically")
+    reasons = list(dict.fromkeys(reasons))
     return ("person" if reasons else "approve"), new, " ".join(s for s in summaries + skipped if s), reasons
 
 
