@@ -349,13 +349,13 @@
   },
   "com.yourname.machinewarmup": {
     "stable": {
-      "version": "0.4.5",
-      "sha256": "a4e3e7261db2de075d5a229a73cb2846e6ebf0d20a5ebd90bf6a8ddae9bc51f1",
-      "url": "https://github.com/Gedas-dev/ncsender-plugin-machine-warmup/releases/download/v0.4.5/com.yourname.machinewarmup_v0.4.5.zip",
-      "tag": "v0.4.5",
-      "assetId": 836056042,
+      "version": "0.5.0",
+      "sha256": "f572cdcc8223fc9362e8d48f03f118a4a5eb56f4a2da3ebfde64ef38f0bf97a5",
+      "url": "https://github.com/Gedas-dev/ncsender-plugin-machine-warmup/releases/download/v0.5.0/com.yourname.machinewarmup_v0.5.0.zip",
+      "tag": "v0.5.0",
+      "assetId": 891375306,
       "minAppVersion": "2.0.225",
-      "approvedAt": "2026-12-05T09:50:10Z",
+      "approvedAt": "2026-12-16T16:50:39Z",
       "by": "bot"
     }
   },
