@@ -1,4 +1,11 @@
 {
+  "com.cncdocs.gcode-reference": {
+    "894041237": {
+      "version": "2.2.1",
+      "why": "person",
+      "issue": 41
+    }
+  },
   "com.community.shellydustextractor": {
     "852102838": {
       "version": "0.10.1",
