@@ -48,5 +48,20 @@
     "file": "vendor/quill.js",
     "plugin": "com.stmoha.quicklaser",
     "version": "0.5.5"
+  },
+  "1d18efd075116631402a1c2ba53fc1b4a091f9eae237034b0dc829dc9118d88c": {
+    "file": "commands.js",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.2.1"
+  },
+  "2f1451a5f1d6b7f01bd3c53dc91376baf90abcd8637803f8ba7f8a2865d5fc78": {
+    "file": "config.html",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.2.1"
+  },
+  "b94d4a2f5642a4add6b94bc39206a91c5d317c07ddb68ce67c2ceb94d10e9003": {
+    "file": "gcode-database.js",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.2.1"
   }
 }
