@@ -37,13 +37,13 @@
   },
   "com.community.shellydustextractor": {
     "stable": {
-      "version": "0.10.1",
-      "sha256": "65e7e3746c6404244007081b70d8caf2496e246b4d07b12b07a792bf69fe7ac9",
-      "url": "https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases/download/v0.10.1/com.community.shellydustextractor_v0.10.1.zip",
-      "tag": "v0.10.1",
-      "assetId": 852388141,
+      "version": "0.11.0",
+      "sha256": "ddde83419b96158156d3c735b5f7532102096da4c2205f00313d5e012d04e01c",
+      "url": "https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases/download/v0.11.0/com.community.shellydustextractor_v0.11.0.zip",
+      "tag": "v0.11.0",
+      "assetId": 896031671,
       "minAppVersion": "2.0.225",
-      "approvedAt": "2026-12-08T21:54:44Z",
+      "approvedAt": "2026-12-17T13:54:42Z",
       "by": "bot"
     }
   },
