@@ -19,7 +19,7 @@ show up in the same place when the author publishes a new release.
 ## Available plugins
 
 <!-- plugins:start -->
-31 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
+32 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
 
 ### Tool changers
 
@@ -46,6 +46,14 @@ Pneumatic automatic tool changer workflow. Uses a single aux output to clamp/unc
 <b><a href="https://github.com/siganberg/ncsender-plugin-rapidchangeatc">Rapid Change ATC</a></b><br>
 <sub>by Francis Marasigan · Community and Pro · <a href="https://github.com/siganberg/ncsender-plugin-rapidchangeatc/releases">releases</a></sub><br>
 Automatic tool changer support for Rapid Change ATC system.
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><a href="https://github.com/siganberg/ncsender-plugin-rapidchangeatcair"><img src="https://raw.githubusercontent.com/siganberg/ncsender-plugin-rapidchangeatcair/main/logo.png" width="56" height="56" alt=""></a></td>
+<td>
+<b><a href="https://github.com/siganberg/ncsender-plugin-rapidchangeatcair">RapidChangeATC Air (Beta)</a></b><br>
+<sub>by Francis Marasigan · Community and Pro · <a href="https://github.com/siganberg/ncsender-plugin-rapidchangeatcair/releases">releases</a></sub><br>
+Tool changer for the RapidChange ATC magazine with the wireless RapidChangeATC Air board: place the magazines on a map of your machine and read the tool sensor over the air. Beta.
 </td>
 </tr>
 </table>
