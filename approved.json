@@ -213,6 +213,18 @@
       "by": "bot"
     }
   },
+  "com.ncsender.rapidchangeatcair": {
+    "stable": {
+      "version": "0.1.2",
+      "sha256": "c6f03494c84b029d6857b5c272b21489fc28082e37eb762d14df9bc05041c048",
+      "url": "https://github.com/siganberg/ncsender-plugin-rapidchangeatcair/releases/download/v0.1.2/com.ncsender.rapidchangeatcair_v0.1.2.zip",
+      "tag": "v0.1.2",
+      "assetId": 892534683,
+      "minAppVersion": "2.0.175",
+      "approvedAt": "2026-12-18T21:58:31Z",
+      "by": "bot"
+    }
+  },
   "com.ncsender.replicator": {
     "stable": {
       "version": "0.1.11",
