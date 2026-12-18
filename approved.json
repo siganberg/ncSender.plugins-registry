@@ -45,6 +45,16 @@
       "minAppVersion": "2.0.225",
       "approvedAt": "2026-12-17T13:54:42Z",
       "by": "bot"
+    },
+    "beta": {
+      "version": "0.12.0-beta.1",
+      "sha256": "b7167f826aff4ba9f5d25a5877e75d3e81861e13c2929ea5ba972602ca0d3fa1",
+      "url": "https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases/download/v0.12.0-beta.1/com.community.shellydustextractor_v0.12.0-beta.1.zip",
+      "tag": "v0.12.0-beta.1",
+      "assetId": 902868029,
+      "minAppVersion": "2.0.225",
+      "approvedAt": "2026-12-18T20:28:52Z",
+      "by": "bot"
     }
   },
   "com.ncsender.3dmesh": {
