@@ -359,13 +359,13 @@
   },
   "com.tmuka.spoilboard-toolbox": {
     "stable": {
-      "version": "0.5.26",
-      "sha256": "cd0c938e9e014f900632b55ffd6ad602e83189c74ed320c9d06715fefc4065ed",
-      "url": "https://github.com/tmuka/ncsender-plugin-spoilboard-toolbox/releases/download/v0.5.26/com.tmuka.spoilboard-toolbox_v0.5.26.zip",
-      "tag": "v0.5.26",
-      "assetId": 879788711,
+      "version": "0.5.27",
+      "sha256": "2f692aa4866f65bbbf4e07e59d5b3c5b4896e4d1e61d8051dfa53591779aa35b",
+      "url": "https://github.com/tmuka/ncsender-plugin-spoilboard-toolbox/releases/download/v0.5.27/com.tmuka.spoilboard-toolbox_v0.5.27.zip",
+      "tag": "v0.5.27",
+      "assetId": 907271932,
       "minAppVersion": "2.0.163",
-      "approvedAt": "2026-12-14T13:43:06Z",
+      "approvedAt": "2026-12-19T19:02:37Z",
       "by": "bot"
     }
   },
