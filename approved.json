@@ -275,13 +275,13 @@
   },
   "com.stmoha.quicklaser": {
     "stable": {
-      "version": "0.8.0",
-      "sha256": "f21235f0c58bd09728f918ff64f57cb729473c2617704e11a9e6c03d3d361281",
-      "url": "https://github.com/stmoha/ncsender-plugin-quicklaser/releases/download/v0.8.0/com.stmoha.quicklaser_0.8.0.zip",
-      "tag": "v0.8.0",
-      "assetId": 880743575,
+      "version": "0.11.0",
+      "sha256": "a0c300ff5f709a930cdf1796907fd8b397a8d4e7587ccf211b50ea4d31baa277",
+      "url": "https://github.com/stmoha/ncsender-plugin-quicklaser/releases/download/v0.11.0/com.stmoha.quicklaser_0.11.0.zip",
+      "tag": "v0.11.0",
+      "assetId": 908606009,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-14T17:15:08Z",
+      "approvedAt": "2026-12-20T02:04:39Z",
       "by": "bot"
     }
   },
