@@ -25,14 +25,14 @@
   },
   "com.cncdocs.rotary-cam": {
     "stable": {
-      "version": "0.15.2",
-      "sha256": "911676953eba682c17897861461cce8b12fcd749e493e04622b8767fb91f2460",
-      "url": "https://github.com/stmoha/ncsender-plugin-rotary-cam/releases/download/v0.15.2/com.cncdocs.rotary-cam_v0.15.2.zip",
-      "tag": "v0.15.2",
-      "assetId": 781438674,
+      "version": "0.15.3",
+      "sha256": "29da90920dc6e34aa89b74f100a3363ec7f417922ef82f808463728716d63e4d",
+      "url": "https://github.com/stmoha/ncsender-plugin-rotary-cam/releases/download/v0.15.3/com.cncdocs.rotary-cam_v0.15.3.zip",
+      "tag": "v0.15.3",
+      "assetId": 908703250,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-05T14:13:21Z",
-      "by": "siganberg"
+      "approvedAt": "2026-12-20T02:34:30Z",
+      "by": "bot"
     }
   },
   "com.community.shellydustextractor": {
