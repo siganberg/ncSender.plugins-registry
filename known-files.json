@@ -63,5 +63,15 @@
     "file": "gcode-database.js",
     "plugin": "com.cncdocs.gcode-reference",
     "version": "2.2.1"
+  },
+  "7dee1e693c7d93b921f42f088807f980e5df41f5f7f98ffa328310bde179df5d": {
+    "file": "commands.js",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.2.2"
+  },
+  "076af4bba4062330eb14aa3afa39a74a5d1bdff458e462939980082fa593692d": {
+    "file": "config.html",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.2.2"
   }
 }
