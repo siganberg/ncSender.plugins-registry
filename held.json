@@ -9,6 +9,11 @@
       "version": "2.2.2",
       "why": "person",
       "issue": 42
+    },
+    "917287160": {
+      "version": "2.3.0",
+      "why": "person",
+      "issue": 43
     }
   },
   "com.community.shellydustextractor": {
