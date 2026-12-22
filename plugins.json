@@ -526,5 +526,21 @@
       "v2": "2.0.88",
       "pro-v2": "2.0.149"
     }
+  },
+  {
+    "id": "com.cotepat.smart-outlets",
+    "name": "Smart Outlets",
+    "author": "cotepat",
+    "description": "Switches your dust collector, shop vac, compressor or lights with the job: on M3/M5, M7, M8/M9 or your own codes, and when a job pauses, resumes or ends. Works over your own network with Shelly, Tasmota, Meross, Philips Hue, WeMo, HomeWizard, Refoss, Home Assistant, and anything with a web address. Mix brands freely, see what each outlet is doing, and compare them on one timeline.",
+    "category": "utility",
+    "version": "1.1.0",
+    "iconUrl": "https://raw.githubusercontent.com/cotepat/ncsender-plugin-smart-outlets/v1.1.0/logo.png",
+    "repository": "https://github.com/cotepat/ncsender-plugin-smart-outlets",
+    "releaseUrl": "https://github.com/cotepat/ncsender-plugin-smart-outlets/releases",
+    "minAppVersion": "2.0.225",
+    "platforms": {
+      "v2": "2.0.225",
+      "pro-v2": "2.0.316"
+    }
   }
 ]

@@ -19,7 +19,7 @@ show up in the same place when the author publishes a new release.
 ## Available plugins
 
 <!-- plugins:start -->
-33 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
+34 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
 
 ### Tool changers
 
@@ -272,6 +272,14 @@ Wireless RGB LED accessory — the strip mirrors the app&#x27;s machine status (
 <b><a href="https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum">Shelly Dust &amp; Vacuum</a></b><br>
 <sub>by Gedas-dev · Community and Pro · <a href="https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases">releases</a></sub><br>
 Switches a dust extractor and a vacuum pump through Shelly relays (Gen2 or newer) on the local network: the extractor follows the spindle, the pump is switched by hand, and each can have an On / Off switch on the main screen that shows when it runs.
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><a href="https://github.com/cotepat/ncsender-plugin-smart-outlets"><img src="https://raw.githubusercontent.com/cotepat/ncsender-plugin-smart-outlets/v1.1.0/logo.png" width="56" height="56" alt=""></a></td>
+<td>
+<b><a href="https://github.com/cotepat/ncsender-plugin-smart-outlets">Smart Outlets</a></b><br>
+<sub>by cotepat · Community and Pro · <a href="https://github.com/cotepat/ncsender-plugin-smart-outlets/releases">releases</a></sub><br>
+Switches your dust collector, shop vac, compressor or lights with the job: on M3/M5, M7, M8/M9 or your own codes, and when a job pauses, resumes or ends. Works over your own network with Shelly, Tasmota, Meross, Philips Hue, WeMo, HomeWizard, Refoss, Home Assistant, and anything with a web address. Mix brands freely, see what each outlet is doing, and compare them on one timeline.
 </td>
 </tr>
 <tr>
