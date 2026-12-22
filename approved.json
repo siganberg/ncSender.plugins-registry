@@ -1,13 +1,13 @@
 {
   "com.cncdocs.gcode-reference": {
     "stable": {
-      "version": "2.3.0",
-      "sha256": "fb3c075dfdd71ca0210cbbcc09beee0148ed91062acd81ead566430d4a67238b",
-      "url": "https://github.com/stmoha/ncsender-plugin-gcode-reference/releases/download/v2.3.0/com.cncdocs.gcode-reference_v2.3.0.zip",
-      "tag": "v2.3.0",
-      "assetId": 917287160,
+      "version": "2.3.1",
+      "sha256": "e4270a66cea0b76a19cf419d8e0ba6d01fcacf407a9ca7c59411ee2cf7856d71",
+      "url": "https://github.com/stmoha/ncsender-plugin-gcode-reference/releases/download/v2.3.1/com.cncdocs.gcode-reference_v2.3.1.zip",
+      "tag": "v2.3.1",
+      "assetId": 918959651,
       "minAppVersion": "0.3.111",
-      "approvedAt": "2026-12-22T05:54:28Z",
+      "approvedAt": "2026-12-22T05:54:51Z",
       "by": "siganberg"
     }
   },

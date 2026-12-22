@@ -88,5 +88,15 @@
     "file": "vendor/codemirror/lib/codemirror.js",
     "plugin": "com.cncdocs.gcode-reference",
     "version": "2.3.0"
+  },
+  "48b1669ef41d236751e571d14b2ebcf8fbdf03b04a5d20d51c7f07cda279f05d": {
+    "file": "commands.js",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.3.1"
+  },
+  "8e6856229bc0c69d38bebe5bc87f1b21ddc038267b1d80e2c1853c549eb337f9": {
+    "file": "config.html",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.3.1"
   }
 }
