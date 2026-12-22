@@ -59,13 +59,13 @@
   },
   "com.cotepat.smart-outlets": {
     "stable": {
-      "version": "1.1.0",
-      "sha256": "8abfcf5464ecccff51cbe9aa363b284979d8966d46f56ef4304c4c12e90741a9",
-      "url": "https://github.com/cotepat/ncsender-plugin-smart-outlets/releases/download/v1.1.0/com.cotepat.smart-outlets-v1.1.0.zip",
-      "tag": "v1.1.0",
-      "assetId": 922456584,
+      "version": "1.1.1",
+      "sha256": "424bc7312367eec2a02ccdd444bc520d2f3a948e9f2609e2d59a73ebf864fffb",
+      "url": "https://github.com/cotepat/ncsender-plugin-smart-outlets/releases/download/v1.1.1/com.cotepat.smart-outlets-v1.1.1.zip",
+      "tag": "v1.1.1",
+      "assetId": 922569576,
       "minAppVersion": "2.0.225",
-      "approvedAt": "2026-12-22T15:53:46Z",
+      "approvedAt": "2026-12-22T16:12:20Z",
       "by": "bot"
     }
   },
