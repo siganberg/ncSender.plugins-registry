@@ -19,7 +19,7 @@ show up in the same place when the author publishes a new release.
 ## Available plugins
 
 <!-- plugins:start -->
-32 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
+33 plugins. This list is generated from [`plugins.json`](./plugins.json); do not edit it by hand.
 
 ### Tool changers
 
@@ -115,6 +115,14 @@ Custom-sized cardboard and paper boxes, drawn flat and cut with a pen, laser, dr
 <b><a href="https://github.com/tmuka/ncsender-plugin-gears">Gears</a></b><br>
 <sub>by tmuka · Community and Pro · <a href="https://github.com/tmuka/ncsender-plugin-gears/releases">releases</a></sub><br>
 Design spur gears, a rack and pinion or a ring gear, and cut them from ncSender: start from the center distance and ratio, watch them mesh, Generate. True involute teeth rounded at the root to fit your bit, backlash for wood and plastic, bores and lightening holes, holding tabs on tooth tips, and the frame&#x27;s axle holes at the exact center distance. Inspired by Matthias Wandel&#x27;s woodgears.ca.
+</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="top"><a href="https://github.com/tmuka/ncsender-plugin-inlay"><img src="https://raw.githubusercontent.com/tmuka/ncsender-plugin-inlay/v0.1.0-beta.2/inlays-icon-6.png" width="56" height="56" alt=""></a></td>
+<td>
+<b><a href="https://github.com/tmuka/ncsender-plugin-inlay">inlays</a></b><br>
+<sub>by tmuka · Community and Pro · <a href="https://github.com/tmuka/ncsender-plugin-inlay/releases">releases</a></sub><br>
+Cuts V-bit inlays from a 2D drawing or typed text: the pocket for the dark wood, the matching plug (mirrored) for the light wood, and a Surface program to take the plugs flush after gluing. Also signs: V-carved, engraved or outlined. Each part has its own stock and zero. Beta.
 </td>
 </tr>
 <tr>

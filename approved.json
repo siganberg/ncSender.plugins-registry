@@ -357,6 +357,18 @@
       "by": "siganberg"
     }
   },
+  "com.tmuka.ncinlay": {
+    "beta": {
+      "version": "0.1.0-beta.2",
+      "sha256": "4f625a69279c4f1ae50454efe60b4f9ab65545d9cf3535528e2834d6ab4182f1",
+      "url": "https://github.com/tmuka/ncsender-plugin-inlay/releases/download/v0.1.0-beta.2/com.tmuka.ncinlay_v0.1.0-beta.2.zip",
+      "tag": "v0.1.0-beta.2",
+      "assetId": 919475167,
+      "minAppVersion": "2.0.88",
+      "approvedAt": "2026-12-22T04:22:53Z",
+      "by": "bot"
+    }
+  },
   "com.tmuka.spoilboard-toolbox": {
     "stable": {
       "version": "0.5.27",
