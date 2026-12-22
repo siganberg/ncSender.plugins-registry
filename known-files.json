@@ -73,5 +73,20 @@
     "file": "config.html",
     "plugin": "com.cncdocs.gcode-reference",
     "version": "2.2.2"
+  },
+  "54228867d2e913767c96cfc3d3cae6dfdf42d6fda06cca8cd2a5e9808268c993": {
+    "file": "commands.js",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.3.0"
+  },
+  "5241c494bf2e5a6a6da56e043b752211f318ac4daf5b49359470a88a3d4ac9a4": {
+    "file": "config.html",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.3.0"
+  },
+  "e98aac5ffa07bae58acd4ff07c4293059f8921c0ae0eba506929d8c6f41c9288": {
+    "file": "vendor/codemirror/lib/codemirror.js",
+    "plugin": "com.cncdocs.gcode-reference",
+    "version": "2.3.0"
   }
 }
