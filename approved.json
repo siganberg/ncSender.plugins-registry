@@ -25,13 +25,13 @@
   },
   "com.cncdocs.rotary-cam": {
     "stable": {
-      "version": "0.17.0",
-      "sha256": "96535094191c5474ad65735052e2a64342de8a12b4976cc195da4c69fc9a53fb",
-      "url": "https://github.com/stmoha/ncsender-plugin-rotary-cam/releases/download/v0.17.0/com.cncdocs.rotary-cam_v0.17.0.zip",
-      "tag": "v0.17.0",
-      "assetId": 917350426,
+      "version": "0.20.0",
+      "sha256": "ab35a38896f269b27724e5bcfec334070020b12dcb048b0fd8af75622b104331",
+      "url": "https://github.com/stmoha/ncsender-plugin-rotary-cam/releases/download/v0.20.0/com.cncdocs.rotary-cam_v0.20.0.zip",
+      "tag": "v0.20.0",
+      "assetId": 925783743,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-21T19:10:06Z",
+      "approvedAt": "2026-12-23T04:43:12Z",
       "by": "bot"
     }
   },
