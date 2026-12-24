@@ -501,7 +501,7 @@
     "author": "stmoha (based on QuickCut by ncSender)",
     "description": "QuickCut's laser version: cut, score and fill shapes, patterns and parting cuts with a laser, engrave formatted text, and burn a speed and power test grid. LightBurn-style, so Z never moves; power, feed, passes and beam width are set in the dialog. Built on QuickCut 0.2.15.",
     "category": "gcode-generator",
-    "version": "0.15.0",
+    "version": "0.15.2",
     "iconUrl": "https://raw.githubusercontent.com/stmoha/ncsender-plugin-quicklaser/v0.5.5/quicklaser/logo.png",
     "repository": "https://github.com/stmoha/ncsender-plugin-quicklaser",
     "releaseUrl": "https://github.com/stmoha/ncsender-plugin-quicklaser/releases",
