@@ -299,13 +299,13 @@
   },
   "com.tmuka.carved-box": {
     "stable": {
-      "version": "0.10.0",
-      "sha256": "23b9d1cf6b4ba5900a59d0c286f512830c63180fb20bc43638c0fffc555766aa",
-      "url": "https://github.com/tmuka/ncsender-plugin-carved-box/releases/download/v0.10.0/com.tmuka.carved-box_v0.10.0.zip",
-      "tag": "v0.10.0",
-      "assetId": 928163710,
+      "version": "0.11.0",
+      "sha256": "75d12f16e408788ddc7e13cca5ab01323ac721c80eefbff725e927f252bd735c",
+      "url": "https://github.com/tmuka/ncsender-plugin-carved-box/releases/download/v0.11.0/com.tmuka.carved-box_v0.11.0.zip",
+      "tag": "v0.11.0",
+      "assetId": 934238679,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-23T13:43:36Z",
+      "approvedAt": "2026-12-24T12:15:31Z",
       "by": "bot"
     }
   },
