@@ -37,13 +37,13 @@
   },
   "com.community.shellydustextractor": {
     "stable": {
-      "version": "0.11.0",
-      "sha256": "ddde83419b96158156d3c735b5f7532102096da4c2205f00313d5e012d04e01c",
-      "url": "https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases/download/v0.11.0/com.community.shellydustextractor_v0.11.0.zip",
-      "tag": "v0.11.0",
-      "assetId": 896031671,
+      "version": "0.11.1",
+      "sha256": "c0ce9fb1701c4ca5d3d27b51e10af4b5cbb7ab80e5a048952b29e648b1351140",
+      "url": "https://github.com/Gedas-dev/ncsender-plugin-shelly-dust-vacuum/releases/download/v0.11.1/com.community.shellydustextractor_v0.11.1.zip",
+      "tag": "v0.11.1",
+      "assetId": 959496125,
       "minAppVersion": "2.0.225",
-      "approvedAt": "2026-12-17T13:54:42Z",
+      "approvedAt": "2026-12-28T16:31:38Z",
       "by": "bot"
     },
     "beta": {
@@ -407,13 +407,13 @@
   },
   "community.vacuum-gauge": {
     "stable": {
-      "version": "1.12.0",
-      "sha256": "85bc4601183021f956d81414eae7a1ff117e28930acf1566ff74f76649885add",
-      "url": "https://github.com/Gedas-dev/ncsender-plugin-vacuum-gauge/releases/download/v1.12.0/community.vacuum-gauge_v1.12.0.zip",
-      "tag": "v1.12.0",
-      "assetId": 894680331,
+      "version": "1.12.1",
+      "sha256": "baa1e153cb509fed60158a1ddf2a1965fc9b49cbe02024c2641f6462cfd72ffd",
+      "url": "https://github.com/Gedas-dev/ncsender-plugin-vacuum-gauge/releases/download/v1.12.1/community.vacuum-gauge_v1.12.1.zip",
+      "tag": "v1.12.1",
+      "assetId": 959495934,
       "minAppVersion": "2.0.225",
-      "approvedAt": "2026-12-17T08:24:04Z",
+      "approvedAt": "2026-12-28T16:31:22Z",
       "by": "bot"
     }
   }
