@@ -263,13 +263,13 @@
   },
   "com.ncsender.tiling": {
     "stable": {
-      "version": "0.1.2",
-      "sha256": "ba443fa996e0a00fc5c33fe6216bca90a47340da0eb3845e6cd646e0bdf2255d",
-      "url": "https://github.com/siganberg/ncsender-plugin-tiling/releases/download/v0.1.2/com.ncsender.tiling_v0.1.2.zip",
-      "tag": "v0.1.2",
-      "assetId": 967407462,
+      "version": "0.1.3",
+      "sha256": "8414d081bfd1e9e0062ca4f9379c086a0fdaaaecebd12143b00f60b945e1d4ae",
+      "url": "https://github.com/siganberg/ncsender-plugin-tiling/releases/download/v0.1.3/com.ncsender.tiling_v0.1.3.zip",
+      "tag": "v0.1.3",
+      "assetId": 976059416,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-29T21:04:10Z",
+      "approvedAt": "2026-12-31T05:09:18Z",
       "by": "bot"
     }
   },
