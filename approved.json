@@ -371,13 +371,13 @@
   },
   "com.tmuka.ncinlay": {
     "beta": {
-      "version": "0.1.0-beta.7",
-      "sha256": "62161cc8f66b1bce0bebaf61024dc51c247a8b6766387b3f8603b74ea483bd40",
-      "url": "https://github.com/tmuka/ncsender-plugin-inlay/releases/download/v0.1.0-beta.7/com.tmuka.ncinlay_v0.1.0-beta.7.zip",
-      "tag": "v0.1.0-beta.7",
-      "assetId": 955726733,
+      "version": "0.1.0-beta.8",
+      "sha256": "f4052c61652839857e9a529234fb4aac161516522457cf3e3ffcfc5fc76c46ca",
+      "url": "https://github.com/tmuka/ncsender-plugin-inlay/releases/download/v0.1.0-beta.8/com.tmuka.ncinlay_v0.1.0-beta.8.zip",
+      "tag": "v0.1.0-beta.8",
+      "assetId": 986985416,
       "minAppVersion": "2.0.88",
-      "approvedAt": "2026-12-28T02:30:15Z",
+      "approvedAt": "2027-01-02T01:49:24Z",
       "by": "bot"
     }
   },
