@@ -191,13 +191,13 @@
   },
   "com.ncsender.pneumaticatc": {
     "stable": {
-      "version": "0.1.71",
-      "sha256": "c86a3e0b36efbafb41fc31785f48406f4acdfa08ee7d6aca443bebe6a2e5c61e",
-      "url": "https://github.com/siganberg/ncsender-plugin-pneumaticatc/releases/download/v0.1.71/com.ncsender.pneumaticatc_v0.1.71.zip",
-      "tag": "v0.1.71",
-      "assetId": 873461821,
+      "version": "0.1.72",
+      "sha256": "9e1f36a0afcfb332ff679211477e3eeb79475f5f0bb020efc5f368a545301226",
+      "url": "https://github.com/siganberg/ncsender-plugin-pneumaticatc/releases/download/v0.1.72/com.ncsender.pneumaticatc_v0.1.72.zip",
+      "tag": "v0.1.72",
+      "assetId": 986611476,
       "minAppVersion": "2.0.182",
-      "approvedAt": "2026-12-13T07:00:17Z",
+      "approvedAt": "2027-01-02T00:18:12Z",
       "by": "bot"
     }
   },
